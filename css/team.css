@@ -1,10 +1,10 @@
 /* =========================================================
-   THE CROSSROADS PAGE STYLES (crossroads.html)
-   Theme: Sleek modern dark slate (Classical cyan vs. Quantum magenta)
-   Rule: Scope all selectors under .crossroads
+   MEET THE TEAM PAGE STYLES (team.html)
+   Layout: Landing page with one section per teammate (photo, name, role)
+   Rule: Scope all selectors under .team
    ========================================================= */
 
-.crossroads {
+.team {
   min-height: calc(100vh - var(--nav-height));
   display: flex;
   flex-direction: column;

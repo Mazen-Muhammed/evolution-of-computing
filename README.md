@@ -1,71 +1,33 @@
 # The Evolution of Computing
 
-Welcome to our **Web Pages Programming** team project!
+Welcome to our **Web Pages Programming** university team project!
 
-We're building a fun, interactive story website about the history (and future) of computers. Every era is its own page with its own retro/modern look and a small **pure CSS puzzle** you have to solve to unlock the next era.
+We're building an interactive story website about the history and future of computers. Each era has its own page, visual style, and pure HTML/CSS mini-challenge that unlocks the next chapter, plus a dedicated page to meet our team.
 
-## The Main Rule
+## Start Here
 
-**Pure HTML5 and Vanilla CSS3 only.**
-- No JavaScript
-- No Bootstrap, Tailwind, or other frameworks
-- No npm or build tools
+- **New to the repo or Git/GitHub?** Read **[PROJECT_GUIDE.md](PROJECT_GUIDE.md)** first — it explains the full project idea, who owns what, and step-by-step Git/GitHub instructions.
+- **Ready to build your section?** Open your section's plan inside `docs/`.
 
-All puzzles and unlocks work with clever CSS (`:has()`, `:checked`, `:valid`, and `pointer-events: none`).
+## Pages & Team Assignments
 
-## Project Files
+| Page | Files | Team | Section Guide |
+| :--- | :--- | :--- | :--- |
+| Intro / Landing | `index.html`, `css/intro.css` | Mazen & 3okasha | [docs/intro.md](docs/intro.md) |
+| 1940s: ENIAC | `era-1940.html`, `css/era-1940.css` | Mazen & 3okasha | [docs/era-1940.md](docs/era-1940.md) |
+| 1970s: Terminal Era | `era-1970.html`, `css/era-1970.css` | Malek & Mohamed Ibrahim | [docs/era-1970.md](docs/era-1970.md) |
+| 1990s: PC & GUI | `era-1990.html`, `css/era-1990.css` | Salem & Ayman | [docs/era-1990.md](docs/era-1990.md) |
+| Modern Era & Future | `future.html`, `css/future.css` | Elnagar & Abdeltawab | [docs/modern-future.md](docs/modern-future.md) |
+| Meet the Team | `team.html`, `css/team.css` | Mazen & 3okasha | [docs/team.md](docs/team.md) |
 
-Each person works on their own HTML and CSS file so we don't step on each other's toes:
+**Shared files:** `css/global.css` (shared reset & top timeline bar) and `assets/` (images & SVGs).
 
-```text
-evolution-of-computing/
-├── index.html          +  css/intro.css         -> Intro / Start page
-├── era-1940.html       +  css/era-1940.css      -> 1940s ENIAC (5-bit binary switches)
-├── era-1970.html       +  css/era-1970.css      -> 1970s Terminal (type "boot" puzzle)
-├── era-1990.html       +  css/era-1990.css      -> 1990s Windows 95 (close 3 error popups)
-├── crossroads.html     +  css/crossroads.css    -> Classical vs. Quantum choice
-├── future.html         +  css/future.css        -> 2026 & Beyond ending
-├── css/global.css                               -> Shared reset & top timeline bar (don't edit without asking the team)
-└── assets/                                      -> Put any images or SVGs here
-```
+## Main Rules
 
-## Two Quick Rules Before You Code
-
-Just in case we combine all pages into one big scrolling page later, follow these two simple habits:
-
-1. **Keep your CSS inside your page class.**
-   Put your page class before your selectors in your CSS file (for example, `.era-1940 h1 { ... }` instead of just `h1 { ... }`).
-2. **Start your HTML `id`s with your page name.**
-   For example: `e1940-b16`, `e1970-cmd`, `e1990-popup1`. That way no two pages ever use the same `id`.
-
-## How to Work with Git (Step by Step)
-
-Never push straight to `main`. Make your own branch, edit **only your files**, and open a Pull Request when you're ready.
-
-**1. Download the project (first time only):**
-```bash
-git clone https://github.com/Mazen-Muhammed/evolution-of-computing.git
-cd evolution-of-computing
-```
-
-**2. Create your own branch:**
-```bash
-git checkout main
-git pull origin main
-git checkout -b era-1940
-```
-*(Change `era-1940` to your own page name.)*
-
-**3. Save and upload your changes:**
-```bash
-git add era-1940.html css/era-1940.css
-git commit -m "Build the 1940s ENIAC page"
-git push -u origin era-1940
-```
-
-**4. Open a Pull Request:**
-Go to the repo on GitHub, click **Compare & pull request**, and we'll review and merge it into `main`.
+- **Pure HTML5 & Vanilla CSS3 only** (no JavaScript, no frameworks, no build tools).
+- **Only edit your own files** and always work on your assigned branch (never push directly to `main`).
+- **Keep styles scoped** under your page class (e.g., `.era-1970`) and **prefix your HTML `id`s** (e.g., `e1970-cmd`).
 
 ## Previewing Your Work
 
-Just double-click your `.html` file to open it in your browser (or use the **Live Server** extension in VS Code).
+Double-click your `.html` file to open it in any browser, or use the **Live Server** extension in VS Code.
