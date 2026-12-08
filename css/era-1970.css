@@ -1,0 +1,14 @@
+/* =========================================================
+   1970s TERMINAL ERA PAGE STYLES (era-1970.html)
+   Theme: Retro CRT monitor (black background, #00ff41 text, monospace)
+   Rule: Scope all selectors under .era-1970
+   ========================================================= */
+
+.era-1970 {
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}

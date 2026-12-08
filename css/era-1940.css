@@ -1,0 +1,14 @@
+/* =========================================================
+   1940s ENIAC PAGE STYLES (era-1940.html)
+   Theme: Vintage paper/beige, serif typography, brass accents
+   Rule: Scope all selectors under .era-1940
+   ========================================================= */
+
+.era-1940 {
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}

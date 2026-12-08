@@ -1,65 +1,71 @@
 # The Evolution of Computing
 
-An interactive, gamified multi-page storytelling website built for the university **Web Pages Programming** team project. Each historical era has its own distinct visual theme and a **Pure CSS** mini-puzzle that unlocks the path to the next era.
+Welcome to our **Web Pages Programming** team project!
 
-## Tech Stack & Strict Rules
+We're building a fun, interactive story website about the history (and future) of computers. Every era is its own page with its own retro/modern look and a small **pure CSS puzzle** you have to solve to unlock the next era.
 
-- **Allowed:** Pure **HTML5** and **Vanilla CSS3** only.
-- **Strictly Forbidden:** No JavaScript, no CSS frameworks (Bootstrap, Tailwind, etc.), and no build tools (`npm`, Vite, etc.).
-- **CSS Interactivity:** Built using `:has()`, `:checked`, `:not(:checked)`, `:valid` (with HTML `pattern`), and locking states (`pointer-events: none` / `display: none`).
+## The Main Rule
 
-## Project Structure
+**Pure HTML5 and Vanilla CSS3 only.**
+- No JavaScript
+- No Bootstrap, Tailwind, or other frameworks
+- No npm or build tools
+
+All puzzles and unlocks work with clever CSS (`:has()`, `:checked`, `:valid`, and `pointer-events: none`).
+
+## Project Files
+
+Each person works on their own HTML and CSS file so we don't step on each other's toes:
 
 ```text
 evolution-of-computing/
-├── index.html               # Intro / Hero page
-├── era-1940.html            # 1940s ENIAC (5-bit binary puzzle)
-├── era-1970.html            # 1970s Terminal Era (command puzzle)
-├── era-1990.html            # 1990s Win95 GUI (error popup puzzle)
-├── crossroads.html          # Classical vs. Quantum branching paths
-├── future.html              # 2026 & Beyond interactive ending
-├── README.md                # Project overview & team Git guide
-├── css/
-│   ├── global.css           # Shared reset, variables, fixed timeline nav
-│   ├── intro.css
-│   ├── era-1940.css
-│   ├── era-1970.css
-│   ├── era-1990.css
-│   ├── crossroads.css
-│   └── future.css
-└── assets/                  # Lightweight images & SVGs
+├── index.html          +  css/intro.css         -> Intro / Start page
+├── era-1940.html       +  css/era-1940.css      -> 1940s ENIAC (5-bit binary switches)
+├── era-1970.html       +  css/era-1970.css      -> 1970s Terminal (type "boot" puzzle)
+├── era-1990.html       +  css/era-1990.css      -> 1990s Windows 95 (close 3 error popups)
+├── crossroads.html     +  css/crossroads.css    -> Classical vs. Quantum choice
+├── future.html         +  css/future.css        -> 2026 & Beyond ending
+├── css/global.css                               -> Shared reset & top timeline bar (don't edit without asking the team)
+└── assets/                                      -> Put any images or SVGs here
 ```
 
-## Scoping Rules (Conflict-Free & Merge-Ready)
+## Two Quick Rules Before You Code
 
-To avoid CSS/ID conflicts (and allow an optional single-page merge later):
+Just in case we combine all pages into one big scrolling page later, follow these two simple habits:
 
-1. Wrap each page's main content in a unique section class (e.g., `<section class="era-1940">`).
-2. Scope all page-specific CSS selectors under that class (e.g., `.era-1940 .switch`).
-3. Prefix all HTML `id` attributes with your page prefix (e.g., `e1940-b16`, `e1970-cmd`, `e1990-win1`).
+1. **Keep your CSS inside your page class.**
+   Put your page class before your selectors in your CSS file (for example, `.era-1940 h1 { ... }` instead of just `h1 { ... }`).
+2. **Start your HTML `id`s with your page name.**
+   For example: `e1940-b16`, `e1970-cmd`, `e1990-popup1`. That way no two pages ever use the same `id`.
 
-## Team Git Workflow
+## How to Work with Git (Step by Step)
 
-`main` stays clean at all times. Each teammate works on their own branch and only edits their assigned HTML and CSS files.
+Never push straight to `main`. Make your own branch, edit **only your files**, and open a Pull Request when you're ready.
 
+**1. Download the project (first time only):**
 ```bash
-# 1. Clone the repository
 git clone https://github.com/Mazen-Muhammed/evolution-of-computing.git
 cd evolution-of-computing
+```
 
-# 2. Make sure main is up to date, then create your branch
+**2. Create your own branch:**
+```bash
 git checkout main
 git pull origin main
-git checkout -b era-1940   # replace with your assigned page/branch name
+git checkout -b era-1940
+```
+*(Change `era-1940` to your own page name.)*
 
-# 3. Work ONLY on your assigned .html and .css files, then commit
+**3. Save and upload your changes:**
+```bash
 git add era-1940.html css/era-1940.css
-git commit -m "Build 1940s ENIAC page and binary puzzle"
-
-# 4. Push your branch and open a Pull Request to main on GitHub
+git commit -m "Build the 1940s ENIAC page"
 git push -u origin era-1940
 ```
 
-## Deployment
+**4. Open a Pull Request:**
+Go to the repo on GitHub, click **Compare & pull request**, and we'll review and merge it into `main`.
 
-Static deployment via **Vercel** linked to the `main` branch on GitHub.
+## Previewing Your Work
+
+Just double-click your `.html` file to open it in your browser (or use the **Live Server** extension in VS Code).

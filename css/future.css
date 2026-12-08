@@ -1,0 +1,14 @@
+/* =========================================================
+   2026 & BEYOND PAGE STYLES (future.html)
+   Theme: Deep dark mode, glassmorphism cards, subtle neon glows
+   Rule: Scope all selectors under .future
+   ========================================================= */
+
+.future {
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}

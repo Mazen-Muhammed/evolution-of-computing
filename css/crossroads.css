@@ -1,0 +1,14 @@
+/* =========================================================
+   THE CROSSROADS PAGE STYLES (crossroads.html)
+   Theme: Sleek modern dark slate (Classical cyan vs. Quantum magenta)
+   Rule: Scope all selectors under .crossroads
+   ========================================================= */
+
+.crossroads {
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
