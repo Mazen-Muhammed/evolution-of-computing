@@ -12,3 +12,43 @@
   justify-content: center;
   padding: 2rem;
 }
+
+body{
+background-color: teal;
+}
+
+
+
+
+.win95-icons-section{
+width: 10%;
+height: auto;
+height: auto;
+display: flex;
+flex-direction: column;
+align-items: center;
+
+
+}
+.win95-icon-container{
+height: auto;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 2px;
+}
+.win95-icon{
+width: 20%;
+height: auto;
+align-self: center;
+margin: auto;
+}
+
+.win95-font{
+width: 30%;
+font: "sans-serif";
+color: white;
+
+
+
+}
