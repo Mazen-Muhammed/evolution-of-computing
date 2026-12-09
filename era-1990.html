@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>1990s: Personal Computers &amp; GUI — The Evolution of Computing</title>
@@ -22,11 +23,186 @@
 
   <main>
     <!-- Rule: Prefix all IDs on this page with "e1990-" (e.g., e1990-popup1) -->
-    <section class="era-1990" id="e1990-section">
-      <h1>1990s: Personal Computers &amp; GUI</h1>
-      <p>TODO: Build the Windows 95 desktop with 3 closable error popups (hidden checkboxes + :has()).</p>
-      <!-- Lock this link via CSS until all 3 popups are closed -->
-      <a href="future.html">Proceed to Modern Era &amp; Future &rarr;</a>
+    <section id="era-1990s" class="era-1990">
+      <!-- Hidden State Checkboxes for the 3 Error Dialogs -->
+      <input type="checkbox" id="close-popup-1" class="sr-only">
+      <input type="checkbox" id="close-popup-2" class="sr-only">
+      <input type="checkbox" id="close-popup-3" class="sr-only">
+
+      <div class="era-grid">
+
+        <!-- Left Column: Classic Win95 Main Info Window -->
+        <article class="win95-tab">
+          <div id="win95-titlebar">
+            <span class="win95-titlebar-text">
+              <span class="win95-app-icon"></span>
+              Evolution_1995.exe
+            </span>
+            <div id="win95-btns">
+              <span class="w95-btn">_</span>
+              <span class="w95-btn">&#9633;</span>
+              <span class="w95-btn">&times;</span>
+            </div>
+          </div>
+
+          <div id="win95-exe">
+            <span><u>F</u>ile</span>
+            <span><u>E</u>dit</span>
+            <span><u>V</u>iew</span>
+            <span><u>H</u>elp</span>
+            <div id=" ">
+            <div id="era-kicker">Chapter 03 &middot; 1990s &middot; Graphical User Interface</div>
+            <h2 id="era-heading">Personal Computers &amp; GUI</h2>
+
+            <p class="era-copy">
+              Windows, icons, menus, and pointers brought computing into millions of living rooms.
+              No longer limited to command lines, everyday users navigated colorful desktops &mdash;
+              and occasionally battled a classic cascade of Windows 95 error popups!
+            </p>
+
+            <div class="mission-box mission-1990s">
+              <span class="mission-label">Mission 03</span>
+              <p>
+                Your 1995 desktop is flooded with system alerts. Click the <strong>[&times;]</strong>
+                button on all <strong>3 error dialog boxes</strong> to restore stability and unlock the Crossroads.
+              </p>
+            </div>
+          </div>
+
+          
+
+            <!-- Live Progress Checkboxes Display (Pure CSS via :has()) -->
+            <div class="win95-tracker" aria-hidden="true">
+              <span class="tracker-pill tracker-1">Popup #1</span>
+              <span class="tracker-pill tracker-2">Popup #2</span>
+              <span class="tracker-pill tracker-3">Popup #3</span>
+            </div>
+
+            <!-- Locked -> Unlocked Proceed Button -->
+            <div class="proceed-wrap">
+              <a href="#era-crossroads" class="btn-proceed btn-proceed--1990s">
+                <span class="proceed-locked-text">
+                  <span class="lock-glyph" aria-hidden="true">&#128274;</span>
+                  Proceed to the Crossroads
+                </span>
+                <span class="proceed-unlocked-text">
+                  <span class="unlock-glyph" aria-hidden="true">&#128275;</span>
+                  Proceed to the Crossroads &darr;
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="win95-statusbar" aria-hidden="true">
+            <span class="w95-status-cell">Windows 95 Desktop</span>
+            <span class="w95-status-cell w95-status-state"></span>
+          </div>
+        </article>
+
+        <!-- Right Column: Interactive Win95 Desktop Stage with 3 Dismissible Popups -->
+        <div class="win95-desktop-stage" aria-label="Windows 95 interactive desktop with 3 error popups">
+
+          <!-- Decorative Retro Desktop Icons (Inline SVGs) -->
+          <div class="desktop-icons" aria-hidden="true">
+            <div class="desktop-icon">
+              <svg viewBox="0 0 36 36" width="36" height="36">
+                <rect x="4" y="4" width="28" height="20" fill="#e5e7eb" stroke="#000" stroke-width="2"/>
+                <rect x="8" y="8" width="20" height="12" fill="#008080"/>
+                <rect x="12" y="25" width="12" height="3" fill="#9ca3af"/>
+                <rect x="6" y="28" width="24" height="4" fill="#d1d5db" stroke="#000" stroke-width="1.5"/>
+              </svg>
+              <span>My Computer</span>
+            </div>
+            <div class="desktop-icon">
+              <svg viewBox="0 0 36 36" width="36" height="36">
+                <polygon points="4,10 14,10 17,13 32,13 32,30 4,30" fill="#facc15" stroke="#000" stroke-width="1.8"/>
+              </svg>
+              <span>My Documents</span>
+            </div>
+            <div class="desktop-icon">
+              <svg viewBox="0 0 36 36" width="36" height="36">
+                <circle cx="18" cy="18" r="12" fill="#3b82f6" stroke="#000" stroke-width="1.8"/>
+                <ellipse cx="18" cy="18" rx="6" ry="12" fill="none" stroke="#dbeafe" stroke-width="1.5"/>
+                <line x1="6" y1="18" x2="30" y2="18" stroke="#dbeafe" stroke-width="1.5"/>
+              </svg>
+              <span>Dial-Up Web</span>
+            </div>
+          </div>
+
+          <!-- Success Card Revealed Underneath Once ALL 3 Popups Are Closed -->
+          <div class="win95-window win95-cleared-card">
+            <div class="win95-titlebar win95-titlebar--success">
+              <span class="win95-titlebar-text">System Restored</span>
+              <div class="win95-title-btns" aria-hidden="true">
+                <span class="w95-btn">&times;</span>
+              </div>
+            </div>
+            <div class="win95-cleared-body">
+              <svg viewBox="0 0 48 48" width="48" height="48" class="cleared-icon" aria-hidden="true">
+                <circle cx="24" cy="24" r="21" fill="#16a34a" stroke="#000" stroke-width="2"/>
+                <path d="M14 25 L21 32 L35 17" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <h3>Desktop Cleared!</h3>
+              <p>All 3 Windows 95 error dialogs were dismissed. Explorer.exe is stable and the Crossroads are unlocked.</p>
+            </div>
+          </div>
+
+          <!-- Popup 1 -->
+          <div class="win95-window win95-popup popup-1">
+            <div class="win95-titlebar">
+              <span class="win95-titlebar-text">Error 01 &mdash; Memory Alert</span>
+              <label for="close-popup-1" class="w95-btn w95-close-label" title="Close Error 01" aria-label="Close Error 01 popup">&times;</label>
+            </div>
+            <div class="popup-body">
+              <span class="w95-alert-badge w95-alert-red" aria-hidden="true">!</span>
+              <p><strong>Low Memory:</strong> 640 KB conventional memory limit exceeded. Close this window to free RAM.</p>
+            </div>
+            <div class="popup-footer">
+              <label for="close-popup-1" class="w95-action-btn">OK</label>
+            </div>
+          </div>
+
+          <!-- Popup 2 -->
+          <div class="win95-window win95-popup popup-2">
+            <div class="win95-titlebar">
+              <span class="win95-titlebar-text">Error 02 &mdash; 56k Modem</span>
+              <label for="close-popup-2" class="w95-btn w95-close-label" title="Close Error 02" aria-label="Close Error 02 popup">&times;</label>
+            </div>
+            <div class="popup-body">
+              <span class="w95-alert-badge w95-alert-yellow" aria-hidden="true">!</span>
+              <p><strong>Dial-Up Dropped:</strong> Someone picked up the landline phone! Dismiss to reconnect.</p>
+            </div>
+            <div class="popup-footer">
+              <label for="close-popup-2" class="w95-action-btn">OK</label>
+            </div>
+          </div>
+
+          <!-- Popup 3 -->
+          <div class="win95-window win95-popup popup-3">
+            <div class="win95-titlebar">
+              <span class="win95-titlebar-text">Error 03 &mdash; Fatal Exception 0E</span>
+              <label for="close-popup-3" class="w95-btn w95-close-label" title="Close Error 03" aria-label="Close Error 03 popup">&times;</label>
+            </div>
+            <div class="popup-body">
+              <span class="w95-alert-badge w95-alert-red" aria-hidden="true">&times;</span>
+              <p><strong>Illegal Operation:</strong> Floppy drive A:\ is not ready. Click <strong>[&times;]</strong> to clear screen.</p>
+            </div>
+            <div class="popup-footer">
+              <label for="close-popup-3" class="w95-action-btn">OK</label>
+            </div>
+          </div>
+
+          <!-- Decorative Win95 Taskbar at Bottom of Stage -->
+          <div class="win95-taskbar" aria-hidden="true">
+            <span class="w95-start-btn">
+              <span class="w95-flag"></span>
+              Start
+            </span>
+            <span class="w95-clock">12:00 PM</span>
+          </div>
+        </div>
+
+      </div>
     </section>
   </main>
 </body>

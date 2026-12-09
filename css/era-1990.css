@@ -5,10 +5,39 @@
    ========================================================= */
 
 .era-1990 {
+  font-family: "DotGothic16", sans-serif;
+  background-color: #098888;
+  background-attachment: fixed;
   min-height: calc(100vh - var(--nav-height));
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
   padding: 2rem;
+  
 }
+
+.era-grid{
+  padding-left: 20px;
+  border-style: outset;
+  height: 600px;
+  width: 450px;
+  background-color: lightgray;
+  border-width: 4px;
+  border-right-color: black;
+  border-bottom-color: black;
+  border-top-color: white;
+  border-left-color: white;
+  box-shadow: 5px 5px 0 rgb(0, 66, 66);
+  position: static;
+
+}
+#win95-content{
+  background-color: aliceblue;
+  border-style: inset;
+  align-content: center;
+  margin-right: 10px;
+  margin-left: 0%;
+}
+.mission-box{
+
+}
+
+
+
