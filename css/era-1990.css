@@ -21,33 +21,39 @@ background-color: teal;
 
 
 .win95-icons-section{
-width: 10%;
-height: auto;
-height: auto;
+width: 20%;
+height: 90%;
 display: flex;
 flex-direction: column;
 align-items: center;
+gap: 5px;
 
 
 }
 .win95-icon-container{
+width: auto;
 height: auto;
 display: flex;
 flex-direction: column;
-align-items: center;
+align-items: self-start;
 gap: 2px;
+background-color: teal;
+border-color: teal;
 }
 .win95-icon{
 width: 20%;
 height: auto;
-align-self: center;
-margin: auto;
+margin-top: 10px;
+margin-left: 20px;
 }
 
 .win95-font{
-width: 30%;
 font: "sans-serif";
 color: white;
+width: auto;
+word-wrap: break-word;
+margin-left: 5px;
+
 
 
 
