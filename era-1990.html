@@ -74,9 +74,50 @@
 </main>
 
 
-<section>
+<section style="display: flexbox; flex-direction: column; margin: auto;">
   
-    <a href="future.html"><button>next</button></a>
+     <div class="calc-window">
+    <div class="calc-titlebar">
+      <span>Calculator</span>
+      <div style="position: fixed; right: 130px;" >
+        <span class="win95-notepad-btn"> - </span>
+        <span class="win95-notepad-btn">  o </span>
+        <span class="win95-notepad-btn"> X</span>
+      </div>
+    </div>
+
+    <div class="calc-body">
+      <input type="radio" name="calc-state" id="state-eq" class="calc-radio" checked />
+      <input type="radio" name="calc-state" id="state-res" class="calc-radio" />
+
+      <div class="calc-screen">
+        <span class="screen-equation">66 + 44</span>
+        <span class="screen-result">110</span>
+      </div>
+
+      <div class="calc-grid">
+        <span class="key disabled">7</span>
+        <span class="key disabled">8</span>
+        <span class="key disabled">9</span>
+        <span class="key disabled">/</span>
+
+        <span class="key disabled">4</span>
+        <span class="key disabled">5</span>
+        <span class="key disabled">6</span>
+        <span class="key disabled">*</span>
+
+        <span class="key disabled">1</span>
+        <span class="key disabled">2</span>
+        <span class="key disabled">3</span>
+        <span class="key disabled">-</span>
+
+        <span class="key disabled">0</span>
+        <span class="key disabled">.</span>
+        <label for="state-res" class="key key-equals">=</label>
+        <span class="key disabled">+</span>
+      </div>
+    </div>
+  </div>
   
 </section>
 
