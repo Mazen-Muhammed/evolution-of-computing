@@ -20,127 +20,229 @@
     </ul>
   </nav>
 
+  <!-- Pure CSS State Controls (No JS) -->
+  <input type="radio" name="calc-state" id="state-eq" class="calc-radio" checked />
+  <input type="radio" name="calc-state" id="state-res" class="calc-radio" />
+
+  <input type="checkbox" id="popup-1-closed" class="gate-checkbox" />
+  <input type="checkbox" id="popup-2-closed" class="gate-checkbox" />
+  <input type="checkbox" id="popup-3-closed" class="gate-checkbox" />
+
   <section class="win95-icons-section">
     <div class="win95-icon-container">
       <img src="../evolution-of-computing/assets/win95-mypc.png" alt="" class="win95-icon">
       <p class="win95-font">My computer</p>
     </div>
-  
+
     <div class="win95-icon-container">
-      <img src="../evolution-of-computing/assets/win95-the internet.png" alt="" class="win95-icon" >
+      <img src="../evolution-of-computing/assets/win95-the internet.png" alt="" class="win95-icon">
       <p class="win95-font">The Internet</p>
     </div>
-  
+
     <div class="win95-icon-container">
       <img src="../evolution-of-computing/assets/win95-LAN-network.png" alt="" class="win95-icon">
       <p class="win95-font">LAN network</p>
     </div>
-  
+
     <div class="win95-icon-container">
       <img src="../evolution-of-computing/assets/win95-trashpin.png" alt="" class="win95-icon">
       <p class="win95-font">Recycle pin</p>
     </div>
+
     <div class="win95-icon-container">
       <img src="../evolution-of-computing/assets/win95-doc.png" alt="" class="win95-icon">
       <p class="win95-font">Documents</p>
     </div>
-
   </section>
 
-<main class="win95-notepad" aria-label="Windows 95 Notepad">
-  <div class="win95-notepad-titlebar">
-    <div class="win95-notepad-titlebar__left">
-      <span class="win95-notepad-titlebar__text">Untitled - Notepad</span>
-    </div>
-    <div class="win95-notepad-window-controls" aria-hidden="true">
-      <span class="win95-notepad-btn">-</span>
-      <span class="win95-notepad-btn">□</span>
-      <span class="win95-notepadbtn">X</span>
-    </div>
-  </div>
-
-  <div class="win95-notepad-menubar">
-    <span><u>F</u>ile</span>
-    <span><u>E</u>dit</span>
-    <span><u>S</u>earch</span>
-    <span><u>H</u>elp</span>
-  </div>
-
-  <div class="win95-notepad-body">
-    <h1>1990s Computing</h1>
-    <p>Personal computers, graphical interfaces, and the early web.</p>
-    <!-- Add more content here to test the vertical scrollbar -->
-  </div>
-</main>
-
-
-<section style="display: flexbox; flex-direction: column; margin: auto;">
-  
-     <div class="calc-window">
-    <div class="calc-titlebar">
-      <span>Calculator</span>
-      <div style="position: fixed; right: 130px;" >
-        <span class="win95-notepad-btn"> - </span>
-        <span class="win95-notepad-btn">  o </span>
-        <span class="win95-notepad-btn"> X</span>
+  <main class="win95-notepad" aria-label="Windows 95 Notepad">
+    <div class="win95-notepad-titlebar">
+      <div class="win95-notepad-titlebar__left">
+        <span class="win95-notepad-titlebar__text">Untitled - Notepad</span>
+      </div>
+      <div class="win95-notepad-window-controls" aria-hidden="true">
+        <span class="win95-notepad-btn">-</span>
+        <span class="win95-notepad-btn">□</span>
+        <span class="win95-notepad-btn">X</span>
       </div>
     </div>
 
-    <div class="calc-body">
-      <input type="radio" name="calc-state" id="state-eq" class="calc-radio" checked />
-      <input type="radio" name="calc-state" id="state-res" class="calc-radio" />
+    <div class="win95-notepad-menubar">
+      <span><u>F</u>ile</span>
+      <span><u>E</u>dit</span>
+      <span><u>S</u>earch</span>
+      <span><u>H</u>elp</span>
+    </div>
 
-      <div class="calc-screen">
-        <span class="screen-equation">66 + 44</span>
-        <span class="screen-result">110</span>
+    <div class="win95-notepad-body">
+      <!-- 1. Introduction -->
+      <section class="story-section">
+        <h1>1990s Computing</h1>
+        <p>
+          In the 1990s, computing stepped out of specialized labs and text-only terminals into everyday homes,
+          schools, and offices. Faster processors, affordable PCs, and visual interfaces turned computers into tools
+          anyone could learn by pointing and clicking.
+        </p>
+      </section>
+
+      <hr class="story-divider">
+
+      <!-- 2. Shift to GUI -->
+      <section class="story-section">
+        <h2>The Shift to GUI (Windows 95 / 98)</h2>
+        <p>
+          Operating systems like Windows 95 and Windows 98 popularized the Start menu, taskbar, overlapping windows,
+          and visual icons. Instead of memorizing command syntax, users navigated folders, launched built-in applets
+          like Calculator and Notepad, and customized their desktop environment visually.
+        </p>
+      </section>
+
+      <!-- 3. The Web Becomes Accessible to Everybody (Appears when '=' is pressed) -->
+      <section class="story-section gated-section part-3">
+        <hr class="story-divider">
+        <h2>The Web Becomes Accessible to Everybody</h2>
+        <p>
+          With graphical web browsers, clickable hyperlinks, early search engines, and dial-up modems, the World Wide
+          Web grew from a research network into a public space. Anyone could publish a page, look up information, and
+          explore connected sites around the globe.
+        </p>
+      </section>
+
+      <!-- 4. Digital Culture & Conclusion (Appears after all 3 pop-ups are closed) -->
+      <section class="story-section gated-section part-4">
+        <hr class="story-divider">
+        <h2>Digital Culture</h2>
+        <p>
+          As more people went online, digital culture exploded: instant messaging, chat rooms, forums, early
+          e-commerce, and shared media created new communities and habits. By the end of the decade, being online
+          was no longer a novelty—it was the launchpad for modern and future computing.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <section class="win95-right-zone">
+    <!-- Calculator (Disappears when '=' is pressed) -->
+    <div class="calc-window">
+      <div class="calc-titlebar">
+        <span>Calculator</span>
+        <div class="win95-notepad-window-controls">
+          <span class="win95-notepad-btn"> - </span>
+          <span class="win95-notepad-btn"> o </span>
+          <span class="win95-notepad-btn"> X</span>
+        </div>
       </div>
 
-      <div class="calc-grid">
-        <span class="key disabled">7</span>
-        <span class="key disabled">8</span>
-        <span class="key disabled">9</span>
-        <span class="key disabled">/</span>
+      <div class="calc-body">
+        <div class="calc-screen">
+          <span class="screen-equation">66 + 44</span>
+          <span class="screen-result">110</span>
+        </div>
 
-        <span class="key disabled">4</span>
-        <span class="key disabled">5</span>
-        <span class="key disabled">6</span>
-        <span class="key disabled">*</span>
+        <div class="calc-grid">
+          <span class="key disabled">7</span>
+          <span class="key disabled">8</span>
+          <span class="key disabled">9</span>
+          <span class="key disabled">/</span>
 
-        <span class="key disabled">1</span>
-        <span class="key disabled">2</span>
-        <span class="key disabled">3</span>
-        <span class="key disabled">-</span>
+          <span class="key disabled">4</span>
+          <span class="key disabled">5</span>
+          <span class="key disabled">6</span>
+          <span class="key disabled">*</span>
 
-        <span class="key disabled">0</span>
-        <span class="key disabled">.</span>
-        <label for="state-res" class="key key-equals">=</label>
-        <span class="key disabled">+</span>
+          <span class="key disabled">1</span>
+          <span class="key disabled">2</span>
+          <span class="key disabled">3</span>
+          <span class="key disabled">-</span>
+
+          <span class="key disabled">0</span>
+          <span class="key disabled">.</span>
+          <label for="state-res" class="key key-equals">=</label>
+          <span class="key disabled">+</span>
+        </div>
       </div>
     </div>
-  </div>
-  
-</section>
 
+    <!-- 3 Zig-Zag Pop-ups (Appear when Calculator disappears) -->
+    <div class="popup-zigzag">
+      <div class="win95-popup popup-1">
+        <div class="win95-popup-titlebar">
+          <span>Dial-Up Connected</span>
+          <label for="popup-1-closed" class="win95-notepad-btn">X</label>
+        </div>
+        <div class="win95-popup-body">
+          <p>56k modem online! Welcome to the World Wide Web.</p>
+          <label for="popup-1-closed" class="win95-action-btn">OK</label>
+        </div>
+      </div>
 
+      <div class="win95-popup popup-2">
+        <div class="win95-popup-titlebar">
+          <span>Web Browser</span>
+          <label for="popup-2-closed" class="win95-notepad-btn">X</label>
+        </div>
+        <div class="win95-popup-body">
+          <p>Hyperlinks &amp; search engines opened the web to everyone.</p>
+          <label for="popup-2-closed" class="win95-action-btn">OK</label>
+        </div>
+      </div>
 
-<footer class="win95-taskbar" aria-label="Windows 95 Taskbar">
-  <button type="button" class="win95-start-btn">
-    <span class="win95-start-logo" aria-hidden="true">❖</span>
-    <span>Start</span>
-  </button>
+      <div class="win95-popup popup-3">
+        <div class="win95-popup-titlebar">
+          <span>You've Got Mail!</span>
+          <label for="popup-3-closed" class="win95-notepad-btn">X</label>
+        </div>
+        <div class="win95-popup-body">
+          <p>Instant messaging &amp; forums sparked digital culture.</p>
+          <label for="popup-3-closed" class="win95-action-btn">OK</label>
+        </div>
+      </div>
+    </div>
 
-  <div class="win95-taskbar__divider" aria-hidden="true"></div>
+    <!-- Chat App Mini-Activity (Appears in right zone after all 3 pop-ups are closed) -->
+    <div class="messenger-box" aria-label="1990s Chat App">
+      <div class="messenger-titlebar">FNAF messenger</div>
+      <div class="messenger-log">
+        <p><strong>patches67:</strong> hey guys ,did you like the 1990s ERA??</p>
+        <p><strong>solair77:</strong> for sure</p>
+        <p><strong>theitalianplumber525:</strong> mama mia,it was amazing</p>
+        <p><strong>you:</strong> yes of course i did</p>
+        <p><strong>patches67:</strong> wonderful,are you ready for the future</p>
+        <p><strong>solair77</strong>:be my sun and gauid the way </p>
+        <p><strong>theitalianplumber525:</strong> let's go</p>
+      </div>
+      <form action="future.html" method="get" class="messenger-form">
+        <input
+          type="text"
+          name="go"
+          class="messenger-input"
+          placeholder="type..."
+          pattern="[Rr][Ee][Aa][Dd][Yy]"
+          title="Type ready"
+          required
+        >
+        <button type="submit" class="win95-action-btn">Send</button>
+      </form>
+    </div>
+  </section>
 
-  <div class="win95-taskbar__apps">
-    <button type="button" class="win95-task-btn is-active">
-      Untitled - Notepad
+  <footer class="win95-taskbar" aria-label="Windows 95 Taskbar">
+    <button type="button" class="win95-start-btn">
+      <span class="win95-start-logo" aria-hidden="true">❖</span>
+      <span>Start</span>
     </button>
-  </div>
 
-  <div class="win95-systray">
-    <span class="win95-clock">4:21 PM</span>
-  </div>
-</footer>
+    <div class="win95-taskbar__divider" aria-hidden="true"></div>
 
+    <div class="win95-taskbar__apps">
+      <button type="button" class="win95-task-btn is-active">
+        Untitled - Notepad
+      </button>
+    </div>
 
+    <div class="win95-systray">
+      <span class="win95-clock">4:21 PM</span>
+    </div>
+  </footer>
+</body>
 </html>
