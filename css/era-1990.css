@@ -15,6 +15,8 @@
 
 body{
 background-color: teal;
+display: flex;
+flex-direction: row;
 }
 
 
@@ -58,3 +60,189 @@ margin-left: 5px;
 
 
 }
+
+
+
+
+
+
+
+.win95-notepad {
+  width: 50%;
+  height: 90%;
+  background-color: #c0c0c0;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  box-shadow: 1px 1px 0 #000000;
+  padding: 2px;
+  font-family: "MS Sans Serif", Tahoma, Arial, sans-serif;
+  color: #000000;
+  box-sizing: border-box
+
+}
+
+.win95-notepad-titlebar {
+  background-color: #000080;
+  color: #ffffff;
+  padding: 2px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 0.85rem;
+}
+
+.win95-notepad-window-controls {
+  display: flex;
+  gap: 2px;
+}
+
+.win95-notepad-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  background-color: #c0c0c0;
+  color: #000000;
+  font-size: 0.7rem;
+  font-weight: bold;
+  line-height: 1;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  box-sizing: border-box;
+}
+
+.win95-notepad-menubar {
+  display: flex;
+  gap: 10px;
+  padding: 3px 6px;
+  font-size: 0.8rem;
+  background-color: #c0c0c0;
+}
+
+.win95-notepad-body {
+  background-color: #ffffff;
+  color: #000000;
+  height: 420px;
+  padding: 10px;
+  font-family: "Courier New", Courier, monospace;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+
+
+
+
+
+
+
+
+
+.win95-taskbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 30px;
+  background-color: #c0c0c0;
+  border-top: 2px solid #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 4px;
+  font-family: "MS Sans Serif", Tahoma, Arial, sans-serif;
+  font-size: 0.8rem;
+  color: #000000;
+  box-sizing: border-box;
+  z-index: 1000;
+}
+
+.win95-start-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 22px;
+  padding: 0 6px;
+  background-color: #c0c0c0;
+  color: #000000;
+  font-weight: bold;
+  font-family: inherit;
+  font-size: inherit;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  cursor: pointer;
+}
+
+.win95-start-btn:active {
+  border-top: 2px solid #404040;
+  border-left: 2px solid #404040;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+.win95-taskbar__divider {
+  width: 2px;
+  height: 20px;
+  border-left: 1px solid #808080;
+  border-right: 1px solid #ffffff;
+  margin: 0 2px;
+}
+
+.win95-taskbar__apps {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.win95-task-btn {
+  height: 22px;
+  min-width: 140px;
+  padding: 0 8px;
+  text-align: left;
+  background-color: #c0c0c0;
+  color: #000000;
+  font-family: inherit;
+  font-size: inherit;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  cursor: pointer;
+}
+
+/* Pressed-in look for the currently active window */
+.win95-task-btn.is-active {
+  font-weight: bold;
+  background-color: #dfdfdf;
+  border-top: 2px solid #404040;
+  border-left: 2px solid #404040;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+.win95-systray {
+  height: 22px;
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  background-color: #c0c0c0;
+  border-top: 1px solid #808080;
+  border-left: 1px solid #808080;
+  border-right: 1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+}
+
