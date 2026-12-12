@@ -1,0 +1,420 @@
+/* خلفية الورق القديم */
+.era-1940 {
+    margin: 0;
+    min-height: 100vh;
+    padding: 32px 20px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #2b2116;
+    background: radial-gradient(circle at center, #f5edd9 40%, #e1cfa9 100%);
+}
+
+.era-1940 *,
+.era-1940 *::before,
+.era-1940 *::after {
+    box-sizing: border-box;
+}
+
+.era-1940 .e1940-input {
+    display: none;
+}
+
+.era-1940 .e1940-wrap {
+    width: 100%;
+    max-width: 1080px;
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* كارت القصة (الشمال) */
+.era-1940 .e1940-story {
+    padding: 30px 26px;
+    background-color: #faf4e6;
+    border: 2px solid #8b6b3e;
+    box-shadow: 0 10px 26px rgba(43, 33, 22, 0.14);
+    display: flex;
+    flex-direction: column;
+}
+
+.era-1940 .e1940-badge {
+    align-self: flex-start;
+    padding: 5px 12px;
+    margin-bottom: 16px;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: #5c4223;
+    background-color: #eadbc0;
+    border: 1px solid #b07d32;
+}
+
+.era-1940 .e1940-title {
+    margin: 0 0 14px;
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.era-1940 .e1940-desc {
+    margin: 0 0 18px;
+    font-size: 16px;
+    line-height: 1.65;
+    color: #4a3b2a;
+}
+
+/* إطار الصورة الأرشيفية */
+.era-1940 .e1940-figure {
+    margin: 0 0 20px;
+}
+
+.era-1940 .e1940-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid #8b6b3e;
+    filter: sepia(0.35);
+}
+
+.era-1940 .e1940-mission {
+    padding: 16px 18px;
+    margin-bottom: 24px;
+    background-color: #f3e8d2;
+    border: 1px dashed #8b6b3e;
+    border-left: 4px solid #b07d32;
+}
+
+.era-1940 .e1940-mission h2 {
+    margin: 0 0 10px;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: #8b5a19;
+}
+
+.era-1940 .e1940-mission ul {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #3d2f20;
+}
+
+/* زرار الفصل التالي (مقفول في البداية) */
+.era-1940 .e1940-next-btn {
+    margin-top: auto;
+    padding: 14px 20px;
+    text-align: center;
+    font-family: "Courier New", monospace;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #4a3b2a;
+    background-color: #dfd2b8;
+    border: 2px solid #9c7134;
+    opacity: 0.45;
+    pointer-events: none;
+    transition: 0.25s ease;
+}
+
+.era-1940 .e1940-next-btn::before {
+    content: "🔒 ";
+}
+
+/* لوحة تحكم ENIAC (اليمين) */
+.era-1940 .e1940-console {
+    padding: 24px 22px;
+    background-color: #1f1a16;
+    border: 4px solid #9c7134;
+    border-radius: 8px;
+    box-shadow: inset 0 0 24px rgba(0, 0, 0, 0.75), 0 14px 30px rgba(24, 18, 12, 0.35);
+    color: #f3e8d2;
+    font-family: "Courier New", monospace;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.era-1940 .e1940-console-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #4a3b2a;
+}
+
+.era-1940 .e1940-plate {
+    padding: 4px 10px;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #f6d58e;
+    background-color: #2d241c;
+    border: 1px solid #9c7134;
+}
+
+.era-1940 .e1940-status {
+    font-size: 12px;
+    font-weight: 700;
+    color: #9e8c74;
+}
+
+.era-1940 .e1940-status::before {
+    content: "● OFFLINE";
+}
+
+/* الأنابيب المفرغة الثلاثة */
+.era-1940 .e1940-tubes {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    padding: 14px 0 4px;
+}
+
+.era-1940 .e1940-tube {
+    width: 44px;
+    height: 64px;
+    border-radius: 22px 22px 6px 6px;
+    background: linear-gradient(180deg, #3a3129 0%, #241e18 100%);
+    border: 2px solid #75582e;
+    border-bottom: 8px solid #9c7134;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.era-1940 .e1940-core {
+    width: 12px;
+    height: 26px;
+    border-radius: 6px;
+    background-color: #4f4338;
+    transition: 0.3s ease;
+}
+
+/* المفاتيح والأزرار */
+.era-1940 .e1940-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.era-1940 .e1940-control,
+.era-1940 .e1940-group {
+    padding: 12px 14px;
+    background-color: #28211b;
+    border: 1px solid #47392b;
+    border-radius: 6px;
+}
+
+.era-1940 .e1940-label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #d7be94;
+}
+
+/* شكل مفتاح الـ Toggle */
+.era-1940 .e1940-toggle {
+    position: relative;
+    display: inline-block;
+    width: 68px;
+    height: 30px;
+    background-color: #120f0c;
+    border: 2px solid #8a642e;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+.era-1940 .e1940-knob {
+    position: absolute;
+    top: 3px;
+    left: 4px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #7d6d5c;
+    transition: 0.2s ease;
+}
+
+.era-1940 .e1940-toggle::after {
+    content: "OFF";
+    position: absolute;
+    right: 8px;
+    top: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #8f7e6a;
+}
+
+.era-1940 .e1940-input:checked+.e1940-toggle .e1940-knob {
+    left: 40px;
+    background-color: #ffcc4d;
+}
+
+.era-1940 .e1940-input:checked+.e1940-toggle::after {
+    content: "ON";
+    left: 9px;
+    right: auto;
+    color: #ffcc4d;
+}
+
+.era-1940 .e1940-input:checked+.e1940-toggle-warn .e1940-knob {
+    background-color: #ef4444;
+}
+
+.era-1940 .e1940-input:checked+.e1940-toggle-warn::after {
+    color: #ef4444;
+}
+
+/* أزرار الاختيار (الفولت والوضع) */
+.era-1940 .e1940-choices {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.era-1940 .e1940-btn-opt {
+    padding: 9px 6px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: #bfa988;
+    background-color: #17130f;
+    border: 1px solid #594632;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.era-1940 .e1940-btn-opt:hover {
+    border-color: #b07d32;
+}
+
+.era-1940 .e1940-input:checked+.e1940-btn-opt {
+    color: #1f1a16;
+    background-color: #d9a441;
+    border-color: #ffe094;
+}
+
+/* رسالة الفوتر */
+.era-1940 .e1940-console-msg {
+    margin-top: auto;
+    padding: 12px;
+    background-color: #16120e;
+    border: 1px solid #4a3b2a;
+    border-radius: 4px;
+    font-size: 12.5px;
+    text-align: center;
+    color: #c9b597;
+}
+
+.era-1940 .e1940-console-msg::before {
+    content: "Switch MAIN POWER ON to begin calibration.";
+}
+
+/* لما الكهرباء تشتغل: الأنابيب تسخن وتنور دهبي */
+.era-1940:has(#e1940-power:checked) .e1940-tube {
+    background: radial-gradient(circle, rgba(255, 204, 77, 0.35) 0%, #2b2116 75%);
+    box-shadow: 0 0 18px rgba(255, 196, 61, 0.5);
+}
+
+.era-1940:has(#e1940-power:checked) .e1940-core {
+    background-color: #ffcc4d;
+    box-shadow: 0 0 12px #ffcc4d;
+}
+
+.era-1940:has(#e1940-power:checked) .e1940-status {
+    color: #d9a441;
+}
+
+.era-1940:has(#e1940-power:checked) .e1940-status::before {
+    content: "● HEATING";
+}
+
+.era-1940:has(#e1940-power:checked) .e1940-console-msg::before {
+    content: "Tubes warm. Now match 220V and COMPUTE mode.";
+}
+
+/* لو مفتاح الـ Overload اتفتح: تحذير أحمر */
+.era-1940:has(#e1940-overload:checked) .e1940-tube {
+    box-shadow: 0 0 18px rgba(239, 68, 68, 0.65);
+}
+
+.era-1940:has(#e1940-overload:checked) .e1940-core {
+    background-color: #ef4444;
+    box-shadow: 0 0 12px #ef4444;
+}
+
+.era-1940:has(#e1940-overload:checked) .e1940-status {
+    color: #ef4444;
+}
+
+.era-1940:has(#e1940-overload:checked) .e1940-status::before {
+    content: "● OVERLOAD";
+}
+
+.era-1940:has(#e1940-overload:checked) .e1940-console-msg {
+    color: #fca5a5;
+    border-color: #991b1b;
+}
+
+.era-1940:has(#e1940-overload:checked) .e1940-console-msg::before {
+    content: "WARNING: Turn OVERLOAD BREAKER back OFF!";
+}
+
+/* حالة الحل الكاملة: كهرباء ON + فولت 220V + وضع COMPUTE + Overload OFF */
+.era-1940:has(#e1940-power:checked):has(#e1940-v220:checked):has(#e1940-compute:checked):has(#e1940-overload:not(:checked)) .e1940-next-btn {
+    opacity: 1;
+    pointer-events: auto;
+    background-color: #b07d32;
+    border-color: #d9a441;
+    color: #fffdf7;
+    box-shadow: 0 0 18px rgba(217, 164, 65, 0.5);
+}
+
+.era-1940:has(#e1940-power:checked):has(#e1940-v220:checked):has(#e1940-compute:checked):has(#e1940-overload:not(:checked)) .e1940-next-btn::before {
+    content: "🔓 ";
+}
+
+.era-1940:has(#e1940-power:checked):has(#e1940-v220:checked):has(#e1940-compute:checked):has(#e1940-overload:not(:checked)) .e1940-status {
+    color: #4ade80;
+}
+
+.era-1940:has(#e1940-power:checked):has(#e1940-v220:checked):has(#e1940-compute:checked):has(#e1940-overload:not(:checked)) .e1940-status::before {
+    content: "● ONLINE";
+}
+
+.era-1940:has(#e1940-power:checked):has(#e1940-v220:checked):has(#e1940-compute:checked):has(#e1940-overload:not(:checked)) .e1940-console-msg {
+    color: #4ade80;
+    background-color: #132215;
+    border-color: #2e7d32;
+}
+
+.era-1940:has(#e1940-power:checked):has(#e1940-v220:checked):has(#e1940-compute:checked):has(#e1940-overload:not(:checked)) .e1940-console-msg::before {
+    content: "✓ ENIAC ONLINE! Click Enter Chapter 02: 1970s to continue.";
+}
+
+/* التجاوب مع الموبايل والتابلت */
+@media (max-width: 900px) {
+    .era-1940 .e1940-wrap {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .era-1940 .e1940-row {
+        grid-template-columns: 1fr;
+    }
+
+    .era-1940 .e1940-title {
+        font-size: 26px;
+    }
+}
