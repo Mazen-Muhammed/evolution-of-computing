@@ -1,9 +1,3 @@
-/* =========================================================
-   1990s WIN95 GUI PAGE STYLES (era-1990.html)
-   Theme: Classic Windows 95 teal desktop (#008080), beveled windows
-   Rule: Scope all selectors under .era-1990
-   ========================================================= */
-
 .era-1990 {
   min-height: calc(100vh - var(--nav-height));
   display: flex;
