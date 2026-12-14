@@ -1,14 +1,250 @@
-/* =========================================================
-   MODERN ERA & FUTURE PAGE STYLES (future.html)
-   Theme: Deep dark mode, glassmorphism cards, subtle neon glows
-   Rule: Scope all selectors under .future
-   ========================================================= */
-
+css
 .future {
-  min-height: calc(100vh - var(--nav-height));
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 2rem;
+    min-height: 100vh;
+    padding: 70px 20px;
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(56, 189, 248, 0.12),
+            transparent 35%
+        ),
+        #080d1a;
+}
+
+.future-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.future-hero {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.future-badge {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    border-radius: 30px;
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.08);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.future-title {
+    font-size: clamp(36px, 6vw, 65px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    background: linear-gradient(90deg, #38bdf8, #818cf8, #c084fc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.future-intro {
+    max-width: 750px;
+    margin: auto;
+    color: #a8b3c7;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.future-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.future-card {
+    position: relative;
+    padding: 30px;
+    background: linear-gradient(145deg, #151f35, #0e1729);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    min-height: 280px;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.future-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(56, 189, 248, 0.5);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3), 0 0 20px rgba(56, 189, 248, 0.08);
+}
+
+.future-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.future-tag {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #38bdf8;
+}
+
+.future-icon {
+    font-size: 35px;
+}
+
+.future-card-title {
+    font-size: 23px;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.future-card-text {
+    color: #a8b3c7;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.future-pill {
+    display: inline-block;
+    padding: 8px 13px;
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 20px;
+    color: #7dd3fc;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.future-card--mobile {
+    border-top: 3px solid #38bdf8;
+}
+
+.future-card--cloud {
+    border-top: 3px solid #818cf8;
+}
+
+.future-card--ai {
+    border-top: 3px solid #c084fc;
+}
+
+.future-card--quantum {
+    border-top: 3px solid #34d399;
+}
+
+.future-card--cloud .future-tag {
+    color: #818cf8;
+}
+
+.future-card--ai .future-tag {
+    color: #c084fc;
+}
+
+.future-card--quantum .future-tag {
+    color: #34d399;
+}
+
+.future-closing {
+    text-align: center;
+    margin-top: 70px;
+    padding-top: 35px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.future-closing-quote {
+    font-size: 22px;
+    font-weight: bold;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+.future-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.future-link {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #38bdf8;
+    color: #080d1a;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    border: 1px solid #38bdf8;
+}
+
+.future-link:hover {
+    background: #0ea5e9;
+    transform: translateY(-3px);
+}
+
+.future-link--secondary {
+    background: transparent;
+    color: #38bdf8;
+}
+
+.future-link--secondary:hover {
+    background: rgba(56, 189, 248, 0.1);
+}
+
+@media (max-width: 768px) {
+    .future {
+        padding: 50px 18px;
+    }
+
+    .future-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .future-hero {
+        margin-bottom: 45px;
+    }
+
+    .future-intro {
+        font-size: 15px;
+    }
+
+    .future-card {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .future-title {
+        font-size: 35px;
+    }
+
+    .future-badge {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .future-card-title {
+        font-size: 20px;
+    }
+
+    .future-card-text {
+        font-size: 14px;
+    }
+
+    .future-pill {
+        font-size: 11px;
+    }
+
+    .future-closing-quote {
+        font-size: 18px;
+    }
+
+    .future-actions {
+        flex-direction: column;
+    }
+
+    .future-link {
+        width: 100%;
+    }
 }
