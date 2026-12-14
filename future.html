@@ -1,33 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Modern Era &amp; Future — The Evolution of Computing</title>
-  <link rel="stylesheet" href="css/global.css">
-  <link rel="stylesheet" href="css/future.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chapter 04 of Evolution of Computing: how mobile, the cloud, AI, and quantum computing shaped the modern era." />
+  <title>The Modern Computing Era — Evolution of Computing</title>
+  <link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;💻&lt;/text&gt;&lt;/svg&gt;" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/future.css" />
 </head>
 <body>
-  <!-- Shared Fixed Timeline Navigation -->
-  <nav class="timeline-nav" aria-label="Computing eras timeline">
-    <ul class="timeline-nav__list">
-      <li><a class="timeline-nav__link" href="index.html">Intro</a></li>
-      <li><a class="timeline-nav__link" href="era-1940.html">1940s</a></li>
-      <li><a class="timeline-nav__link" href="era-1970.html">1970s</a></li>
-      <li><a class="timeline-nav__link" href="era-1990.html">1990s</a></li>
-      <li><a class="timeline-nav__link is-active" aria-current="page" href="future.html">Modern &amp; Future</a></li>
-      <li><a class="timeline-nav__link" href="team.html">Team</a></li>
-    </ul>
-  </nav>
+  <main id="future-section" class="future">
+    <div class="future-container">
 
-  <main>
-    <!-- Rule: Prefix all IDs on this page with "future-" (e.g., future-agi) -->
-    <section class="future" id="future-section">
-      <h1>Modern Era &amp; Future</h1>
-      <p>TODO: Build the Modern Era &amp; Future experience (see docs/modern-future.md for the full plan).</p>
-      <a href="team.html">Meet the Team &rarr;</a>
-      <a href="index.html">&larr; Restart Journey</a>
-    </section>
+      <header id="future-hero" class="future-hero">
+        <span class="future-badge">CHAPTER 04 • 2000S - PRESENT • THE MODERN ERA</span>
+        <h1 id="future-title" class="future-title">The Modern Computing Era</h1>
+        <p class="future-intro">
+          Computers broke free from beige desks — shrinking into our pockets, linking the entire planet through the cloud, and evolving from tools that follow instructions into systems that learn.
+        </p>
+      </header>
+
+      <section id="future-pillars" class="future-grid" aria-labelledby="future-title">
+
+        <article id="future-mobile" class="future-card future-card--mobile">
+          <div class="future-card-top">
+            <span class="future-tag">01 // MOBILE</span>
+            <span class="future-icon" aria-hidden="true">📱</span>
+          </div>
+          <h2 class="future-card-title">Mobile &amp; Ubiquitous Computing</h2>
+          <p class="future-card-text">
+            Smartphones merged phones, cameras, GPS, and full computers into glass slabs we carry everywhere. Computing shifted from a dedicated room to constant, everyday access on the move.
+          </p>
+          <div class="future-pill">Then vs. Now: Millions of times faster than 1940s ENIAC</div>
+        </article>
+
+        <article id="future-cloud" class="future-card future-card--cloud">
+          <div class="future-card-top">
+            <span class="future-tag">02 // THE CLOUD</span>
+            <span class="future-icon" aria-hidden="true">☁️</span>
+          </div>
+          <h2 class="future-card-title">The Cloud &amp; Global Web</h2>
+          <p class="future-card-text">
+            Massive global data centers and high-speed networks moved files, apps, and compute power beyond a single hard drive. Teams and users now collaborate and stream data seamlessly from anywhere.
+          </p>
+          <div class="future-pill">Then vs. Now: Local storage vs. planetary data centers</div>
+        </article>
+
+        <article id="future-ai" class="future-card future-card--ai">
+          <div class="future-card-top">
+            <span class="future-tag">03 // ARTIFICIAL INTELLIGENCE</span>
+            <span class="future-icon" aria-hidden="true">🤖</span>
+          </div>
+          <h2 class="future-card-title">AI, GPUs &amp; Machine Learning</h2>
+          <p class="future-card-text">
+            Parallel processing and modern machine learning enabled software to recognize patterns, understand language, and assist in complex tasks. Systems moved beyond rigid step-by-step rules toward adaptive intelligence.
+          </p>
+          <div class="future-pill">Then vs. Now: Fixed rules vs. data-driven learning</div>
+        </article>
+
+        <article id="future-quantum" class="future-card future-card--quantum">
+          <div class="future-card-top">
+            <span class="future-tag">04 // QUANTUM FRONTIER</span>
+            <span class="future-icon" aria-hidden="true">⚛️</span>
+          </div>
+          <h2 class="future-card-title">Quantum Frontier &amp; Beyond</h2>
+          <p class="future-card-text">
+            Quantum computing explores qubits and quantum phenomena to tackle problems that challenge classical silicon. Alongside next-generation hardware, it points toward a new frontier in simulation, security, and discovery.
+          </p>
+          <div class="future-pill">Then vs. Now: Classical bits vs. quantum frontier</div>
+        </article>
+
+      </section>
+
+      <footer id="future-closing" class="future-closing">
+        <p class="future-closing-quote">&ldquo;From room-sized vacuum tubes to your pocket.&rdquo;</p>
+        <nav class="future-actions" aria-label="Page Navigation">
+          <a href="team.html" class="future-link">Meet the Team →</a>
+          <a href="index.html" class="future-link future-link--secondary">↺ Restart Journey</a>
+        </nav>
+      </footer>
+
+    </div>
   </main>
 </body>
 </html>
