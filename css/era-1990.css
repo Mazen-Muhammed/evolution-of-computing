@@ -133,6 +133,41 @@ body {
   box-sizing: border-box;
 }
 
+
+#state-res:checked ~ .win95-notepad .mission-divider {
+  display: none;
+}
+.mission-box {
+   width: 80%;
+  height: 28%;
+  background-color: #fffce6;
+  border-top: 2px solid #404040;
+  border-left: 2px solid #404040;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  padding: 2%;
+}
+.mission-box h4 {
+  color: #000080;
+}
+.mission-2,
+.mission-3 {
+  display: none;
+}
+#state-res:checked ~ .win95-notepad .mission-1 {
+  display: none;
+}
+#state-res:checked ~ .win95-notepad .mission-2 {
+  display: block;
+}
+#popup-1-closed:checked ~ #popup-2-closed:checked ~ #popup-3-closed:checked ~ .win95-notepad .mission-2 {
+  display: none;
+}
+#popup-1-closed:checked ~ #popup-2-closed:checked ~ #popup-3-closed:checked ~ .win95-notepad .mission-3 {
+  display: block;
+}
+
+
 .story-divider {
   border: 0;
   border-top: 1px dashed #808080;
@@ -143,7 +178,6 @@ body {
   display: none;
 }
 
-/* Right Side Zone: Calculator -> Zig-Zag Pop-ups -> Chat App */
 .win95-right-zone {
   width: 30%;
   display: flex;
@@ -152,7 +186,6 @@ body {
   margin: auto;
 }
 
-/* calc.css */
 .calc-window {
   width: 220px;
   background: #c0c0c0;
@@ -228,7 +261,6 @@ body {
   background: #b5b5b5;
 }
 
-/* Zig-Zag Pop-ups (Hidden until '=' is clicked) */
 .popup-zigzag {
   display: none;
   flex-direction: column;
@@ -304,7 +336,6 @@ body {
   border-bottom: 2px solid #ffffff;
 }
 
-/* Chat App Mini-Activity (in right zone) */
 .messenger-box {
   display: none;
   width: 240px;
@@ -362,9 +393,6 @@ body {
   border-bottom: 2px solid #ffffff;
 }
 
-/* ---------------- State Transitions (Pure CSS) ---------------- */
-
-/* 1. When '=' is clicked: Calculator disappears, Zig-zag pop-ups & Part 3 appear */
 #state-res:checked ~ .win95-right-zone .calc-window {
   display: none;
 }
@@ -377,14 +405,12 @@ body {
   display: block;
 }
 
-/* 2. Closing each pop-up hides that pop-up */
 #popup-1-closed:checked ~ .win95-right-zone .popup-1,
 #popup-2-closed:checked ~ .win95-right-zone .popup-2,
 #popup-3-closed:checked ~ .win95-right-zone .popup-3 {
   display: none;
 }
 
-/* 3. When all 3 pop-ups are closed: Part 4 appears in Notepad & Chat appears in right zone */
 #popup-1-closed:checked ~ #popup-2-closed:checked ~ #popup-3-closed:checked ~ .win95-notepad .part-4 {
   display: block;
 }
@@ -393,7 +419,6 @@ body {
   display: block;
 }
 
-/* ---------------- Taskbar ---------------- */
 .win95-taskbar {
   position: fixed;
   bottom: 0;
