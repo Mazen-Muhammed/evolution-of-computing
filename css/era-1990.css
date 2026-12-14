@@ -61,7 +61,7 @@ body {
 }
 
 .win95-notepad {
-  width: 50%;
+  width: 60%;
   height: 90%;
   background-color: #c0c0c0;
   border-top: 2px solid #ffffff;
@@ -73,6 +73,7 @@ body {
   font-family: "MS Sans Serif", Tahoma, Arial, sans-serif;
   color: #000000;
   box-sizing: border-box;
+  margin: central;
 }
 
 .win95-notepad-titlebar {
@@ -121,7 +122,7 @@ body {
 .win95-notepad-body {
   background-color: #ffffff;
   color: #000000;
-  height: 420px;
+  height: 520px;
   padding: 10px;
   font-family: "Courier New", Courier, monospace;
   border-top: 2px solid #808080;
@@ -139,7 +140,7 @@ body {
 }
 .mission-box {
    width: 80%;
-  height: 28%;
+  height: 22%;
   background-color: #fffce6;
   border-top: 2px solid #404040;
   border-left: 2px solid #404040;
