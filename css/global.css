@@ -34,7 +34,11 @@ body {
   min-height: 100vh;
   font-family: var(--font-sans);
   line-height: 1.6;
-  padding-top: var(--nav-height); /* Keeps content below the fixed timeline bar */
+}
+
+/* Only add top offset on pages that include the fixed timeline bar */
+body:has(.timeline-nav) {
+  padding-top: var(--nav-height);
 }
 
 img,

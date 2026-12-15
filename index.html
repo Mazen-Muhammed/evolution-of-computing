@@ -4,29 +4,65 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Evolution of Computing</title>
-  <link rel="stylesheet" href="css/global.css">
+  <!-- ربط ملف التصميم: لازم intro.css يكون جوه فولدر css جنب الملف ده -->
   <link rel="stylesheet" href="css/intro.css">
 </head>
-<body>
-  <!-- Shared Fixed Timeline Navigation -->
-  <nav class="timeline-nav" aria-label="Computing eras timeline">
-    <ul class="timeline-nav__list">
-      <li><a class="timeline-nav__link is-active" aria-current="page" href="index.html">Intro</a></li>
-      <li><a class="timeline-nav__link" href="era-1940.html">1940s</a></li>
-      <li><a class="timeline-nav__link" href="era-1970.html">1970s</a></li>
-      <li><a class="timeline-nav__link" href="era-1990.html">1990s</a></li>
-      <li><a class="timeline-nav__link" href="future.html">Modern &amp; Future</a></li>
-      <li><a class="timeline-nav__link" href="team.html">Team</a></li>
-    </ul>
-  </nav>
 
-  <main>
-    <!-- Rule: Prefix all IDs on this page with "intro-" -->
-    <section class="intro" id="intro-section">
-      <h1>The Evolution of Computing</h1>
-      <p>TODO: Add subtitle, hero visuals, and styled "Start the Journey" button.</p>
-      <a href="era-1940.html">Start the Journey &rarr;</a>
+<!-- كلاس intro مهم جداً لأن كل تنسيقات الـ CSS مربوطة بيه -->
+<body class="intro">
+
+  <main class="intro-wrapper" id="intro-main">
+
+    <section class="intro-hero" id="intro-hero">
+      <span class="intro-badge">INTERACTIVE TIMELINE • 1940 – PRESENT</span>
+
+      <!-- العنوان الرئيسي في الصفحة -->
+      <h1 class="intro-title" id="intro-title">The Evolution of Computing</h1>
+
+      <p class="intro-subtitle" id="intro-subtitle">
+        From giant machines to pocket-sized intelligence — explore the evolution of computing,
+        solve challenges, and unlock the future, one era at a time
+      </p>
+
+      <div class="intro-actions">
+        <!-- غير href لو اسم صفحة البداية اتغير -->
+        <a href="era-1940.html" class="intro-btn-primary" id="intro-start-btn">
+          Start the Journey <span class="intro-arrow">→</span>
+        </a>
+        <a href="team.html" class="intro-btn-secondary" id="intro-team-btn">
+          Meet the Team
+        </a>
+      </div>
     </section>
+
+    <!-- شريط عرض الـ 4 حقب (للعرض فقط بدون روابط) -->
+    <section class="intro-roadmap" id="intro-roadmap">
+      <div class="intro-card intro-card--1940">
+        <span class="intro-era-tag">01 • 1940s</span>
+        <h2>ENIAC &amp; Binary</h2>
+        <p>Vintage switches &amp; vacuum-tube computing</p>
+      </div>
+
+      <div class="intro-card intro-card--1970">
+        <span class="intro-era-tag">02 • 1970s</span>
+        <h2>The Terminal Era</h2>
+        <p>Retro CRT screens &amp; UNIX commands</p>
+      </div>
+
+      <div class="intro-card intro-card--1990">
+        <span class="intro-era-tag">03 • 1990s</span>
+        <h2>Personal Computers</h2>
+        <p>Classic Windows 95 desktop &amp; GUI</p>
+      </div>
+
+      <div class="intro-card intro-card--modern">
+        <span class="intro-era-tag">04 • Modern</span>
+        <h2>Modern Computing</h2>
+        <p>Smartphones, cloud, AI &amp; quantum</p>
+      </div>
+    </section>
+
   </main>
+
 </body>
 </html>
