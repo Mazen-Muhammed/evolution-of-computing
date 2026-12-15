@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1940s: The ENIAC Era — Byte Through Time</title>
+    <!-- تأكد إن era-1940.css موجود جوه فولدر css -->
+    <link rel="stylesheet" href="css/era-1940.css">
+</head>
+
+<body class="era-1940">
+
+    <main class="e1940-wrap" id="e1940-main">
+
+        <!-- الكارت الشمال: القصة والمهمة -->
+        <section class="e1940-story" id="e1940-story">
+            <span class="e1940-badge">CHAPTER 01 • 1940S • ENIAC</span>
+
+            <!-- تقدر تغير العنوان والوصف من هنا -->
+            <h1 class="e1940-title" id="e1940-title">1940s: The ENIAC Era</h1>
+
+            <p class="e1940-desc">
+                In 1945, ENIAC filled an entire room with 18,000 vacuum tubes and miles of cables.
+                There were no keyboards or screens — engineers had to set voltages, route circuits,
+                and flip heavy brass switches by hand just to run a single calculation.
+            </p>
+
+            <!-- صورة أرشيفية: لو عندك صورة حقيقية لـ ENIAC حطها في assets وبدل المسار هنا -->
+            <figure class="e1940-figure">
+                <img src="e1940-eniac.svg.png" alt="ENIAC vacuum tube rack schematic, 1945" class="e1940-photo">
+                <img src="e1940-enias.svg.jpg" alt="ENIAC vacuum tube rack schematic, 1945" class="e1940-photo">
+            </figure>
+
+            <!-- صندوق المهمة -->
+            <div class="e1940-mission" id="e1940-mission">
+                <h2>MISSION 01: BRING ENIAC ONLINE</h2>
+                <ul>
+                    <li>Flip <strong>Main Power</strong> to <strong>ON</strong> to heat the vacuum tubes.</li>
+                    <li>Set <strong>Voltage</strong> to <strong>220V</strong> and <strong>Mode</strong> to
+                        <strong>COMPUTE</strong>.
+                    </li>
+                    <li>Keep the <strong>Overload</strong> breaker <strong>OFF</strong>.</li>
+                </ul>
+            </div>
+
+            <!-- زرار الفصل التالي: يفتح فقط لما الشروط الـ 4 تتظبط -->
+            <a href="era-1970.html" class="e1940-next-btn" id="e1940-next-btn">
+                Enter Chapter 02: 1970s →
+            </a>
+        </section>
+
+        <!-- الكارت اليمين: لوحة تحكم ENIAC -->
+        <section class="e1940-console" id="e1940-console">
+
+            <div class="e1940-console-top">
+                <span class="e1940-plate">ENIAC CONTROL DESK</span>
+                <span class="e1940-status" id="e1940-status"></span>
+            </div>
+
+            <!-- 3 أنابيب مفرغة بتتفاعل مع حالة الكهرباء والحل -->
+            <div class="e1940-tubes">
+                <div class="e1940-tube"><span class="e1940-core"></span></div>
+                <div class="e1940-tube"><span class="e1940-core"></span></div>
+                <div class="e1940-tube"><span class="e1940-core"></span></div>
+            </div>
+
+            <!-- صف المفاتيح: كهرباء + حماية -->
+            <div class="e1940-row">
+                <div class="e1940-control">
+                    <span class="e1940-label">MAIN POWER</span>
+                    <input type="checkbox" id="e1940-power" class="e1940-input">
+                    <label for="e1940-power" class="e1940-toggle">
+                        <span class="e1940-knob"></span>
+                    </label>
+                </div>
+
+                <div class="e1940-control">
+                    <span class="e1940-label">OVERLOAD BREAKER</span>
+                    <input type="checkbox" id="e1940-overload" class="e1940-input">
+                    <label for="e1940-overload" class="e1940-toggle e1940-toggle-warn">
+                        <span class="e1940-knob"></span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- اختيار الفولت (Radio Buttons) -->
+            <div class="e1940-group">
+                <span class="e1940-label">LINE VOLTAGE</span>
+                <div class="e1940-choices">
+                    <input type="radio" name="e1940-volt" id="e1940-v110" class="e1940-input" checked>
+                    <label for="e1940-v110" class="e1940-btn-opt">110V</label>
+
+                    <input type="radio" name="e1940-volt" id="e1940-v220" class="e1940-input">
+                    <label for="e1940-v220" class="e1940-btn-opt">220V</label>
+
+                    <input type="radio" name="e1940-volt" id="e1940-v440" class="e1940-input">
+                    <label for="e1940-v440" class="e1940-btn-opt">440V</label>
+                </div>
+            </div>
+
+            <!-- اختيار وضع التشغيل (Radio Buttons) -->
+            <div class="e1940-group">
+                <span class="e1940-label">OPERATION MODE</span>
+                <div class="e1940-choices">
+                    <input type="radio" name="e1940-mode" id="e1940-standby" class="e1940-input" checked>
+                    <label for="e1940-standby" class="e1940-btn-opt">STANDBY</label>
+
+                    <input type="radio" name="e1940-mode" id="e1940-diag" class="e1940-input">
+                    <label for="e1940-diag" class="e1940-btn-opt">DIAGNOSTIC</label>
+
+                    <input type="radio" name="e1940-mode" id="e1940-compute" class="e1940-input">
+                    <label for="e1940-compute" class="e1940-btn-opt">COMPUTE</label>
+                </div>
+            </div>
+
+            <!-- رسالة أسفل اللوحة بتتغير حسب الحالة -->
+            <div class="e1940-console-msg" id="e1940-msg"></div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
