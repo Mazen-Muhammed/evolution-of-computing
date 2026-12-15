@@ -1,14 +1,146 @@
-/* =========================================================
-   1970s TERMINAL ERA PAGE STYLES (era-1970.html)
-   Theme: Retro CRT monitor (black background, #00ff41 text, monospace)
-   Rule: Scope all selectors under .era-1970
-   ========================================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-.era-1970 {
-  min-height: calc(100vh - var(--nav-height));
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 2rem;
+body {
+    background-color: #111711;
+    color: #b5c99c;
+    font-family: "Courier New", monospace;
+}
+
+/* Main Section */
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    gap: 35px;
+}
+
+/* Left Side */
+
+.left-box {
+    width: 50%;
+}
+
+.chapter {
+    color: #8b9b72;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.title {
+    color: #c6dba5;
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.story {
+    color: #a9b99b;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.mission {
+    background-color: #1a2419;
+    padding: 20px;
+    margin-top: 25px;
+    border-left: 3px solid #9caf75;
+}
+
+.mission h3 {
+    color: #c1d99b;
+    margin-bottom: 12px;
+}
+
+.mission p {
+    color: #a9b99b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.command {
+    background-color: #293526;
+    color: #d0e6a5;
+    padding: 4px;
+    border: 1px solid #697b50;
+}
+
+.next-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 20px;
+    border: 1px solid #879b67;
+    color: #c1d99b;
+    text-decoration: none;
+}
+
+.next-btn:hover {
+    background-color: #a5bd7d;
+    color: #111711;
+}
+
+/* Right Side */
+
+.right-box {
+    width: 50%;
+    background-color: #080d08;
+    border: 2px solid #43533a;
+}
+
+.terminal-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background-color: #202b1d;
+    color: #b5c99c;
+    border-bottom: 1px solid #43533a;
+}
+
+.status {
+    color: #c49a55;
+}
+
+.terminal-content {
+    padding: 25px;
+}
+
+.line {
+    color: #a5c47d;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.command-form {
+    margin-top: 30px;
+}
+
+.command-form label {
+    display: block;
+    color: #c1d99b;
+    margin-bottom: 10px;
+}
+
+.command-form input {
+    width: 100%;
+    padding: 12px;
+    background-color: #111711;
+    border: 1px solid #697b50;
+    color: #c6dba5;
+    font-family: "Courier New", monospace;
+}
+
+.error {
+    display: none;
+    color: #cf7770;
+    margin-top: 20px;
+}
+
+.success {
+    display: none;
+    color: #a5c47d;
+    margin-top: 20px;
 }
