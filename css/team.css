@@ -1,14 +1,97 @@
 /* =========================================================
-   MEET THE TEAM PAGE STYLES (team.html)
-   Layout: Landing page with one section per teammate (photo, name, role)
-   Rule: Scope all selectors under .team
+   TEAM PAGE STYLES (team.html)
+   Simple, clean editorial list scoped under .team
    ========================================================= */
 
 .team {
-  min-height: calc(100vh - var(--nav-height));
+  min-height: 100vh;
+  background-color: #f6f4ef;
+  color: #1c1917;
+  padding: 4rem 1.5rem;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+.team .team-container {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* Header */
+.team .team-header {
+  padding-bottom: 1.25rem;
+  border-bottom: 2px solid #1c1917;
+  margin-bottom: 1rem;
+}
+
+.team .team-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.team .team-subtitle {
+  color: #57534e;
+  font-size: 0.95rem;
+}
+
+/* Team List */
+.team .team-list {
+  list-style: none;
+}
+
+.team .team-row {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  padding: 2rem;
+  gap: 1rem;
+  padding: 1.1rem 0.5rem;
+  border-bottom: 1px solid #d6d3cb;
+}
+
+.team .team-row:hover {
+  background-color: #edeae2;
+}
+
+.team .team-name {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1c1917;
+}
+
+.team .team-role {
+  font-size: 0.95rem;
+  color: #57534e;
+  text-align: right;
+}
+
+/* Back Link */
+.team .team-footer {
+  margin-top: 2rem;
+}
+
+.team .team-back {
+  color: #1c1917;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid #1c1917;
+  padding-bottom: 2px;
+}
+
+.team .team-back:hover {
+  color: #57534e;
+  border-bottom-color: #57534e;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .team .team-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .team .team-role {
+    text-align: left;
+  }
 }
