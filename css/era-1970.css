@@ -92,6 +92,9 @@ body {
     color: #426b4b;
     background-color: #080f0a;
     text-decoration: none;
+    opacity: 0.45;
+    pointer-events: none;
+    transition: 0.25s ease;
 }
 
 .next-btn:hover {
@@ -170,4 +173,26 @@ body {
     display: none;
     color: #00ff41;
     margin-top: 20px;
+}
+
+/* Pure CSS Unlock Logic */
+
+.container:has(#cmd:not(:placeholder-shown):invalid) .error {
+    display: block;
+}
+
+.container:has(#cmd:valid) .next-btn {
+    opacity: 1;
+    pointer-events: auto;
+    border-color: #00ff41;
+    color: #00ff41;
+    box-shadow: 0 0 15px rgba(0, 255, 65, 0.35);
+}
+
+.container:has(#cmd:valid) .success {
+    display: block;
+}
+
+.container:has(#cmd:valid) .status {
+    color: #00ff41;
 }
