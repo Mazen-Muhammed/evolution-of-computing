@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1940s: The ENIAC Era — Byte Through Time</title>
+    <link rel="stylesheet" href="css/era-1940.css">
+</head>
+
+<body class="era-1940">
+
+    <main class="e1940-wrap" id="e1940-main">
+
+        <!-- الصف الأول (يمين وشمال): الكلام وجنبه الصور -->
+        <section class="e1940-story" id="e1940-story">
+            <span class="e1940-badge">CHAPTER 01 • 1940S • ENIAC &amp; VACUUM TUBES</span>
+
+            <h1 class="e1940-title" id="e1940-title">The Dawn of Electronic Computing</h1>
+
+            <p class="e1940-desc">
+                In 1945, early electronic computers like <strong>ENIAC</strong> filled entire rooms,
+                running on <strong>18,000 glowing vacuum tubes</strong> and punch cards. Every number
+                and instruction was represented using pure binary switches — <strong>ON (1)</strong> and <strong>OFF
+                    (0)</strong>.
+            </p>
+
+            <div class="e1940-mission" id="e1940-mission">
+                <h2>MISSION 01</h2>
+                <p class="e1940-mission-text">
+                    Each lamp has a number value (<code>32, 16, 8, 4, 2, 1</code>). Click the switches on the
+                    ENIAC panel below to turn lamps ON or OFF and make the number
+                    <span class="e1940-target-badge">12</span> in binary to unlock the 1970s!
+                </p>
+            </div>
+
+            <a href="era-1970.html" class="e1940-next-btn" id="e1940-next-btn">
+                <span class="e1940-lock-icon"></span>
+                <span>Enter Chapter 02: 1970s →</span>
+            </a>
+        </section>
+
+        <!-- الصور جنب الكلام -->
+        <aside class="e1940-gallery" id="e1940-gallery">
+            <img src="e1940-eniac.svg.png" alt="ENIAC vacuum tube rack schematic, 1945" class="e1940-photo">
+            <img src="e1940-enias.svg.jpg" alt="ENIAC vacuum tube rack schematic, 1945" class="e1940-photo">
+        </aside>
+
+        <!-- الصف الثاني (تحتهم بالعرض): اللعبة الأصلية (لوحة الـ 6 لمبات والمفاتيح) -->
+        <section class="e1940-panel" id="e1940-panel">
+
+            <div class="e1940-panel-header">
+                <span class="e1940-plate-name">ENIAC 6-BIT REGISTER</span>
+                <span class="e1940-pilot" id="e1940-status"></span>
+            </div>
+
+            <div class="e1940-board-grid">
+                <div class="e1940-bit">
+                    <input type="checkbox" id="e1940-b32" class="e1940-input">
+                    <div class="e1940-lamp"><span class="e1940-filament"></span></div>
+                    <span class="e1940-weight">32</span>
+                    <label for="e1940-b32" class="e1940-switch"><span class="e1940-lever"></span></label>
+                    <span class="e1940-digit"></span>
+                </div>
+
+                <div class="e1940-bit">
+                    <input type="checkbox" id="e1940-b16" class="e1940-input">
+                    <div class="e1940-lamp"><span class="e1940-filament"></span></div>
+                    <span class="e1940-weight">16</span>
+                    <label for="e1940-b16" class="e1940-switch"><span class="e1940-lever"></span></label>
+                    <span class="e1940-digit"></span>
+                </div>
+
+                <div class="e1940-bit">
+                    <input type="checkbox" id="e1940-b8" class="e1940-input">
+                    <div class="e1940-lamp"><span class="e1940-filament"></span></div>
+                    <span class="e1940-weight">8</span>
+                    <label for="e1940-b8" class="e1940-switch"><span class="e1940-lever"></span></label>
+                    <span class="e1940-digit"></span>
+                </div>
+
+                <div class="e1940-bit">
+                    <input type="checkbox" id="e1940-b4" class="e1940-input">
+                    <div class="e1940-lamp"><span class="e1940-filament"></span></div>
+                    <span class="e1940-weight">4</span>
+                    <label for="e1940-b4" class="e1940-switch"><span class="e1940-lever"></span></label>
+                    <span class="e1940-digit"></span>
+                </div>
+
+                <div class="e1940-bit">
+                    <input type="checkbox" id="e1940-b2" class="e1940-input">
+                    <div class="e1940-lamp"><span class="e1940-filament"></span></div>
+                    <span class="e1940-weight">2</span>
+                    <label for="e1940-b2" class="e1940-switch"><span class="e1940-lever"></span></label>
+                    <span class="e1940-digit"></span>
+                </div>
+
+                <div class="e1940-bit">
+                    <input type="checkbox" id="e1940-b1" class="e1940-input">
+                    <div class="e1940-lamp"><span class="e1940-filament"></span></div>
+                    <span class="e1940-weight">1</span>
+                    <label for="e1940-b1" class="e1940-switch"><span class="e1940-lever"></span></label>
+                    <span class="e1940-digit"></span>
+                </div>
+            </div>
+
+            <div class="e1940-panel-footer" id="e1940-footer">
+                <p class="e1940-msg-default">
+                    Flip the switches to equal 12 (Hint: 8 + 4 = 12).
+                </p>
+                <p class="e1940-msg-solved">
+                    ✓ BINARY 001100 = 12 CONFIRMED! Click "Enter Chapter 02: 1970s" to continue.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
