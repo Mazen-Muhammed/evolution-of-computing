@@ -22,18 +22,19 @@
     display: none;
 }
 
+/* الشبكة الرئيسية: الكلام وجنبه الصور فوق، وتحتهم اللعبة بالعرض الكامل */
 .era-1940 .e1940-wrap {
     width: 100%;
     max-width: 1080px;
     display: grid;
-    grid-template-columns: 1fr 1.05fr;
-    gap: 28px;
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 24px;
     align-items: stretch;
 }
 
-/* كارت القصة (الشمال) */
+/* كارت القصة والمهمة */
 .era-1940 .e1940-story {
-    padding: 30px 26px;
+    padding: 28px 26px;
     background-color: #faf4e6;
     border: 2px solid #8b6b3e;
     box-shadow: 0 10px 26px rgba(43, 33, 22, 0.14);
@@ -44,7 +45,7 @@
 .era-1940 .e1940-badge {
     align-self: flex-start;
     padding: 5px 12px;
-    margin-bottom: 16px;
+    margin-bottom: 14px;
     font-family: "Courier New", monospace;
     font-size: 11px;
     font-weight: 700;
@@ -61,55 +62,61 @@
 }
 
 .era-1940 .e1940-desc {
-    margin: 0 0 18px;
+    margin: 0 0 20px;
     font-size: 16px;
     line-height: 1.65;
     color: #4a3b2a;
 }
 
-/* إطار الصورة الأرشيفية */
-.era-1940 .e1940-figure {
-    margin: 0 0 20px;
-}
-
-.era-1940 .e1940-photo {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 4px;
-    border: 1px solid #8b6b3e;
-    filter: sepia(0.35);
-}
-
 .era-1940 .e1940-mission {
     padding: 16px 18px;
-    margin-bottom: 24px;
+    margin-bottom: 22px;
     background-color: #f3e8d2;
     border: 1px dashed #8b6b3e;
     border-left: 4px solid #b07d32;
 }
 
 .era-1940 .e1940-mission h2 {
-    margin: 0 0 10px;
+    margin: 0 0 8px;
     font-family: "Courier New", monospace;
     font-size: 13px;
     letter-spacing: 1px;
     color: #8b5a19;
 }
 
-.era-1940 .e1940-mission ul {
+.era-1940 .e1940-mission-text {
     margin: 0;
-    padding-left: 18px;
     font-size: 14.5px;
-    line-height: 1.7;
+    line-height: 1.6;
     color: #3d2f20;
 }
 
-/* زرار الفصل التالي (مقفول في البداية) */
+.era-1940 .e1940-mission-text code {
+    font-family: "Courier New", monospace;
+    font-weight: 700;
+    color: #2b2116;
+}
+
+.era-1940 .e1940-target-badge {
+    display: inline-block;
+    padding: 1px 9px;
+    margin: 0 2px;
+    font-family: "Courier New", monospace;
+    font-weight: 700;
+    color: #fffdf7;
+    background-color: #b07d32;
+    border: 1px solid #755019;
+    border-radius: 3px;
+}
+
+/* زرار الفصل التالي (مقفول افتراضياً) */
 .era-1940 .e1940-next-btn {
     margin-top: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
     padding: 14px 20px;
-    text-align: center;
     font-family: "Courier New", monospace;
     font-size: 15px;
     font-weight: 700;
@@ -122,299 +129,284 @@
     transition: 0.25s ease;
 }
 
-.era-1940 .e1940-next-btn::before {
-    content: "🔒 ";
+.era-1940 .e1940-lock-icon::before {
+    content: "🔒";
 }
 
-/* لوحة تحكم ENIAC (اليمين) */
-.era-1940 .e1940-console {
+/* عمود الصور جنب الكلام */
+.era-1940 .e1940-gallery {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px;
+    background-color: #faf4e6;
+    border: 2px solid #8b6b3e;
+    box-shadow: 0 10px 26px rgba(43, 33, 22, 0.14);
+}
+
+.era-1940 .e1940-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid #8b6b3e;
+    filter: sepia(0.35);
+}
+
+/* لوحة الـ 6 لمبات تحتهم بعرض الصف كامل */
+.era-1940 .e1940-panel {
+    grid-column: 1 / -1;
     padding: 24px 22px;
     background-color: #1f1a16;
     border: 4px solid #9c7134;
     border-radius: 8px;
     box-shadow: inset 0 0 24px rgba(0, 0, 0, 0.75), 0 14px 30px rgba(24, 18, 12, 0.35);
     color: #f3e8d2;
-    font-family: "Courier New", monospace;
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
-.era-1940 .e1940-console-top {
+.era-1940 .e1940-panel-header {
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
+    gap: 12px;
     padding-bottom: 12px;
     border-bottom: 2px solid #4a3b2a;
+    font-family: "Courier New", monospace;
 }
 
-.era-1940 .e1940-plate {
+.era-1940 .e1940-plate-name {
     padding: 4px 10px;
-    font-size: 12.5px;
+    font-size: 13px;
     font-weight: 700;
-    letter-spacing: 1px;
+    letter-spacing: 1.4px;
     color: #f6d58e;
     background-color: #2d241c;
     border: 1px solid #9c7134;
 }
 
-.era-1940 .e1940-status {
+.era-1940 .e1940-pilot {
     font-size: 12px;
     font-weight: 700;
-    color: #9e8c74;
+    letter-spacing: 1px;
+    color: #d9a441;
 }
 
-.era-1940 .e1940-status::before {
-    content: "● OFFLINE";
+.era-1940 .e1940-pilot::before {
+    content: "● STANDBY";
 }
 
-/* الأنابيب المفرغة الثلاثة */
-.era-1940 .e1940-tubes {
-    display: flex;
-    justify-content: center;
-    gap: 28px;
-    padding: 14px 0 4px;
-}
-
-.era-1940 .e1940-tube {
-    width: 44px;
-    height: 64px;
-    border-radius: 22px 22px 6px 6px;
-    background: linear-gradient(180deg, #3a3129 0%, #241e18 100%);
-    border: 2px solid #75582e;
-    border-bottom: 8px solid #9c7134;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: 0.3s ease;
-}
-
-.era-1940 .e1940-core {
-    width: 12px;
-    height: 26px;
-    border-radius: 6px;
-    background-color: #4f4338;
-    transition: 0.3s ease;
-}
-
-/* المفاتيح والأزرار */
-.era-1940 .e1940-row {
+/* شبكة الـ 6 لمبات */
+.era-1940 .e1940-board-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(6, 1fr);
     gap: 14px;
 }
 
-.era-1940 .e1940-control,
-.era-1940 .e1940-group {
-    padding: 12px 14px;
+.era-1940 .e1940-bit {
+    padding: 14px 8px;
     background-color: #28211b;
     border: 1px solid #47392b;
     border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
 }
 
-.era-1940 .e1940-label {
-    display: block;
-    margin-bottom: 10px;
-    font-size: 11.5px;
+.era-1940 .e1940-lamp {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #5c5044 0%, #352e27 55%, #1d1814 100%);
+    border: 2px solid #75582e;
+    box-shadow: inset 0 -4px 8px rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.25s ease;
+}
+
+.era-1940 .e1940-filament {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border-top: 2px solid #6b5b4a;
+    transition: 0.25s ease;
+}
+
+.era-1940 .e1940-weight {
+    padding: 2px 8px;
+    min-width: 38px;
+    text-align: center;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
     font-weight: 700;
-    letter-spacing: 1px;
-    color: #d7be94;
+    color: #e6c687;
+    background-color: #17130f;
+    border: 1px solid #8a642e;
+    border-radius: 3px;
 }
 
-/* شكل مفتاح الـ Toggle */
-.era-1940 .e1940-toggle {
-    position: relative;
-    display: inline-block;
-    width: 68px;
-    height: 30px;
+.era-1940 .e1940-switch {
+    width: 34px;
+    height: 54px;
     background-color: #120f0c;
     border: 2px solid #8a642e;
-    border-radius: 16px;
+    border-radius: 6px;
     cursor: pointer;
+    display: flex;
+    justify-content: center;
+    padding: 4px;
+    box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.85);
 }
 
-.era-1940 .e1940-knob {
-    position: absolute;
-    top: 3px;
-    left: 4px;
-    width: 20px;
-    height: 20px;
-    border-radius: 50%;
-    background-color: #7d6d5c;
+.era-1940 .e1940-lever {
+    width: 22px;
+    height: 22px;
+    border-radius: 4px;
+    background: linear-gradient(180deg, #8c7b68 0%, #4d4135 100%);
+    border: 1px solid #a89378;
+    transform: translateY(20px);
     transition: 0.2s ease;
 }
 
-.era-1940 .e1940-toggle::after {
-    content: "OFF";
-    position: absolute;
-    right: 8px;
-    top: 6px;
-    font-size: 11px;
+.era-1940 .e1940-digit {
+    font-family: "Courier New", monospace;
+    font-size: 16px;
     font-weight: 700;
     color: #8f7e6a;
 }
 
-.era-1940 .e1940-input:checked+.e1940-toggle .e1940-knob {
-    left: 40px;
-    background-color: #ffcc4d;
+.era-1940 .e1940-digit::after {
+    content: "0";
 }
 
-.era-1940 .e1940-input:checked+.e1940-toggle::after {
-    content: "ON";
-    left: 9px;
-    right: auto;
+/* حالة التشغيل لكل لمبة لوحدها */
+.era-1940 .e1940-bit:has(input:checked) .e1940-lamp {
+    background: radial-gradient(circle at 40% 35%, #fff6cc 0%, #ffcc4d 50%, #c97a00 100%);
+    border-color: #ffd970;
+    box-shadow:
+        0 0 22px rgba(255, 204, 77, 0.9),
+        0 0 42px rgba(217, 164, 65, 0.45);
+}
+
+.era-1940 .e1940-bit:has(input:checked) .e1940-filament {
+    border-top-color: #ffffff;
+    box-shadow: 0 -2px 8px #ffffff;
+}
+
+.era-1940 .e1940-bit:has(input:checked) .e1940-lever {
+    transform: translateY(0);
+    background: linear-gradient(180deg, #f3c86a 0%, #b07d32 100%);
+    border-color: #ffe29a;
+}
+
+.era-1940 .e1940-bit:has(input:checked) .e1940-digit {
     color: #ffcc4d;
 }
 
-.era-1940 .e1940-input:checked+.e1940-toggle-warn .e1940-knob {
-    background-color: #ef4444;
+.era-1940 .e1940-bit:has(input:checked) .e1940-digit::after {
+    content: "1";
 }
 
-.era-1940 .e1940-input:checked+.e1940-toggle-warn::after {
-    color: #ef4444;
-}
-
-/* أزرار الاختيار (الفولت والوضع) */
-.era-1940 .e1940-choices {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 8px;
-}
-
-.era-1940 .e1940-btn-opt {
-    padding: 9px 6px;
-    text-align: center;
-    font-size: 12px;
-    font-weight: 700;
-    color: #bfa988;
-    background-color: #17130f;
-    border: 1px solid #594632;
-    border-radius: 4px;
-    cursor: pointer;
-    transition: 0.2s ease;
-}
-
-.era-1940 .e1940-btn-opt:hover {
-    border-color: #b07d32;
-}
-
-.era-1940 .e1940-input:checked+.e1940-btn-opt {
-    color: #1f1a16;
-    background-color: #d9a441;
-    border-color: #ffe094;
-}
-
-/* رسالة الفوتر */
-.era-1940 .e1940-console-msg {
-    margin-top: auto;
-    padding: 12px;
+/* شريط الحالة أسفل اللوحة */
+.era-1940 .e1940-panel-footer {
+    padding: 12px 14px;
     background-color: #16120e;
     border: 1px solid #4a3b2a;
     border-radius: 4px;
-    font-size: 12.5px;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
     text-align: center;
+}
+
+.era-1940 .e1940-msg-default {
+    margin: 0;
     color: #c9b597;
 }
 
-.era-1940 .e1940-console-msg::before {
-    content: "Switch MAIN POWER ON to begin calibration.";
+.era-1940 .e1940-msg-solved {
+    display: none;
+    margin: 0;
+    font-weight: 700;
+    color: #4ade80;
 }
 
-/* لما الكهرباء تشتغل: الأنابيب تسخن وتنور دهبي */
-.era-1940:has(#e1940-power:checked) .e1940-tube {
-    background: radial-gradient(circle, rgba(255, 204, 77, 0.35) 0%, #2b2116 75%);
-    box-shadow: 0 0 18px rgba(255, 196, 61, 0.5);
-}
-
-.era-1940:has(#e1940-power:checked) .e1940-core {
-    background-color: #ffcc4d;
-    box-shadow: 0 0 12px #ffcc4d;
-}
-
-.era-1940:has(#e1940-power:checked) .e1940-status {
-    color: #d9a441;
-}
-
-.era-1940:has(#e1940-power:checked) .e1940-status::before {
-    content: "● HEATING";
-}
-
-.era-1940:has(#e1940-power:checked) .e1940-console-msg::before {
-    content: "Tubes warm. Now match 220V and COMPUTE mode.";
-}
-
-/* لو مفتاح الـ Overload اتفتح: تحذير أحمر */
-.era-1940:has(#e1940-overload:checked) .e1940-tube {
-    box-shadow: 0 0 18px rgba(239, 68, 68, 0.65);
-}
-
-.era-1940:has(#e1940-overload:checked) .e1940-core {
-    background-color: #ef4444;
-    box-shadow: 0 0 12px #ef4444;
-}
-
-.era-1940:has(#e1940-overload:checked) .e1940-status {
-    color: #ef4444;
-}
-
-.era-1940:has(#e1940-overload:checked) .e1940-status::before {
-    content: "● OVERLOAD";
-}
-
-.era-1940:has(#e1940-overload:checked) .e1940-console-msg {
-    color: #fca5a5;
-    border-color: #991b1b;
-}
-
-.era-1940:has(#e1940-overload:checked) .e1940-console-msg::before {
-    content: "WARNING: Turn OVERLOAD BREAKER back OFF!";
-}
-
-/* حالة الحل الكاملة: كهرباء ON + فولت 220V + وضع COMPUTE + Overload OFF */
-.era-1940:has(#e1940-power:checked):has(#e1940-v220:checked):has(#e1940-compute:checked):has(#e1940-overload:not(:checked)) .e1940-next-btn {
+/* فتح المرحلة فقط عند تكوين 12 (001100: 8 + 4 شغالين والباقي مطفي) */
+.era-1940:has(#e1940-b32:not(:checked)):has(#e1940-b16:not(:checked)):has(#e1940-b8:checked):has(#e1940-b4:checked):has(#e1940-b2:not(:checked)):has(#e1940-b1:not(:checked)) .e1940-next-btn {
     opacity: 1;
     pointer-events: auto;
     background-color: #b07d32;
     border-color: #d9a441;
     color: #fffdf7;
-    box-shadow: 0 0 18px rgba(217, 164, 65, 0.5);
+    box-shadow: 0 0 20px rgba(217, 164, 65, 0.55);
 }
 
-.era-1940:has(#e1940-power:checked):has(#e1940-v220:checked):has(#e1940-compute:checked):has(#e1940-overload:not(:checked)) .e1940-next-btn::before {
-    content: "🔓 ";
+.era-1940:has(#e1940-b32:not(:checked)):has(#e1940-b16:not(:checked)):has(#e1940-b8:checked):has(#e1940-b4:checked):has(#e1940-b2:not(:checked)):has(#e1940-b1:not(:checked)) .e1940-lock-icon::before {
+    content: "🔓";
 }
 
-.era-1940:has(#e1940-power:checked):has(#e1940-v220:checked):has(#e1940-compute:checked):has(#e1940-overload:not(:checked)) .e1940-status {
+.era-1940:has(#e1940-b32:not(:checked)):has(#e1940-b16:not(:checked)):has(#e1940-b8:checked):has(#e1940-b4:checked):has(#e1940-b2:not(:checked)):has(#e1940-b1:not(:checked)) .e1940-pilot {
     color: #4ade80;
+    text-shadow: 0 0 10px rgba(74, 222, 128, 0.65);
 }
 
-.era-1940:has(#e1940-power:checked):has(#e1940-v220:checked):has(#e1940-compute:checked):has(#e1940-overload:not(:checked)) .e1940-status::before {
-    content: "● ONLINE";
+.era-1940:has(#e1940-b32:not(:checked)):has(#e1940-b16:not(:checked)):has(#e1940-b8:checked):has(#e1940-b4:checked):has(#e1940-b2:not(:checked)):has(#e1940-b1:not(:checked)) .e1940-pilot::before {
+    content: "● SIGNAL LOCKED: 12";
 }
 
-.era-1940:has(#e1940-power:checked):has(#e1940-v220:checked):has(#e1940-compute:checked):has(#e1940-overload:not(:checked)) .e1940-console-msg {
-    color: #4ade80;
-    background-color: #132215;
+.era-1940:has(#e1940-b32:not(:checked)):has(#e1940-b16:not(:checked)):has(#e1940-b8:checked):has(#e1940-b4:checked):has(#e1940-b2:not(:checked)):has(#e1940-b1:not(:checked)) .e1940-msg-default {
+    display: none;
+}
+
+.era-1940:has(#e1940-b32:not(:checked)):has(#e1940-b16:not(:checked)):has(#e1940-b8:checked):has(#e1940-b4:checked):has(#e1940-b2:not(:checked)):has(#e1940-b1:not(:checked)) .e1940-msg-solved {
+    display: block;
+}
+
+.era-1940:has(#e1940-b32:not(:checked)):has(#e1940-b16:not(:checked)):has(#e1940-b8:checked):has(#e1940-b4:checked):has(#e1940-b2:not(:checked)):has(#e1940-b1:not(:checked)) .e1940-panel-footer {
     border-color: #2e7d32;
+    background-color: #132215;
 }
 
-.era-1940:has(#e1940-power:checked):has(#e1940-v220:checked):has(#e1940-compute:checked):has(#e1940-overload:not(:checked)) .e1940-console-msg::before {
-    content: "✓ ENIAC ONLINE! Click Enter Chapter 02: 1970s to continue.";
-}
-
-/* التجاوب مع الموبايل والتابلت */
-@media (max-width: 900px) {
+/* التجاوب مع الشاشات */
+@media (max-width: 850px) {
     .era-1940 .e1940-wrap {
         grid-template-columns: 1fr;
     }
+
+    .era-1940 .e1940-gallery {
+        flex-direction: row;
+    }
+
+    .era-1940 .e1940-photo {
+        width: calc(50% - 8px);
+    }
 }
 
-@media (max-width: 520px) {
-    .era-1940 .e1940-row {
-        grid-template-columns: 1fr;
+@media (max-width: 560px) {
+    .era-1940 .e1940-board-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .era-1940 .e1940-gallery {
+        flex-direction: column;
+    }
+
+    .era-1940 .e1940-photo {
+        width: 100%;
     }
 
     .era-1940 .e1940-title {
         font-size: 26px;
+    }
+
+    .era-1940 .e1940-panel-header {
+        flex-direction: column;
+        align-items: flex-start;
     }
 }
