@@ -36,28 +36,12 @@
   animation: intro-fade-up 0.7s ease forwards;
 }
 
-.intro .intro-badge {
-  display: inline-block;
-  padding: 6px 16px;
-  margin-bottom: 22px;
-  border-radius: 999px;
-  border: 1px solid rgba(56, 189, 248, 0.35);
-  background: rgba(56, 189, 248, 0.08);
-  color: #bae6fd;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-}
-
 .intro .intro-title {
   margin: 0 0 16px;
   font-size: 56px;
   font-weight: 800;
   line-height: 1.12;
-  background: linear-gradient(135deg, #f8fafc 30%, #38bdf8 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #f8fafc;
 }
 
 .intro .intro-subtitle {
@@ -134,7 +118,6 @@
   border-radius: 12px;
   background-color: rgba(15, 23, 42, 0.65);
   border: 1px solid rgba(148, 163, 184, 0.16);
-  border-top: 3px solid #38bdf8;
   transition: transform 0.25s ease;
 }
 
@@ -164,32 +147,16 @@
   color: #94a3b8;
 }
 
-.intro .intro-card--1940 {
-  border-top-color: #d9a441;
-}
-
 .intro .intro-card--1940 .intro-era-tag {
   color: #d9a441;
-}
-
-.intro .intro-card--1970 {
-  border-top-color: #00ff41;
 }
 
 .intro .intro-card--1970 .intro-era-tag {
   color: #00ff41;
 }
 
-.intro .intro-card--1990 {
-  border-top-color: #14b8a6;
-}
-
 .intro .intro-card--1990 .intro-era-tag {
   color: #14b8a6;
-}
-
-.intro .intro-card--modern {
-  border-top-color: #38bdf8;
 }
 
 .intro .intro-card--modern .intro-era-tag {
